@@ -1,0 +1,3277 @@
+mpirank = 0               
+mpisize = 2               
+Time for reading the raw input file is 0.00014937 [s]
+
+UPF_File is not defined. 
+Use the old format of pseudopotential by defininig PeriodTable in the input file.
+This option will become deprecated in the future
+
+*********************************************************************
+Common information
+*********************************************************************
+
+Super cell                           = +1.02160000e+01 +1.02160000e+01 +1.02160000e+01 
+Grid Wavefunction                    = 16              16              16              
+Grid Density                         = 32              32              32              
+Mixing dimension                     = 8               
+Mixing variable                      = potential       
+Mixing type                          = broyden         
+Mixing Steplength                    = +7.00000000e-01 
+Temperature                          = +1.00000000e-04 [K]   
+Extra states                         = 24              
+Smearing scheme                      = FD              
+PeriodTable File                     = HGH.bin         
+Pseudo Type                          = HGH             
+PW Solver                            = PPCG            
+XC Type                              = XC_LDA_XC_TETER93
+SCF Outer Tol                        = +1.00000000e-08 
+SCF Outer MaxIter                    = 1000            
+SCF Free Energy Per Atom Tol         = +1.00000000e-04 
+Eig Min Tolerence                    = +1.00000000e-09 
+Eig Tolerence                        = +1.00000000e-12 
+Eig MaxIter                          = 3               
+Eig Tolerance Dyn                    = false   
+Num unused state                     = 0               
+EcutWavefunction                     = +1.00000000e+01 
+Density GridFactor                   = +2.00000000e+00 
+Use Atom Density                     = false   
+Use VLocal                           = false   
+RestartDensity                       = false   
+RestartWfn                           = false   
+OutputDensity                        = false   
+OutputPotential                      = false   
+Number of Extra Electron             = 0               
+
+*********************************************************************
+PWDFT information
+*********************************************************************
+
+SCF Phi MaxIter                      = 10              
+SCF Phi Tol                          = +1.00000000e-06 
+Hybrid ACE                           = true    
+Hybrid DF                            = false   
+Hybrid Active Init                   = false   
+Hybrid Mixing Type                   = nested          
+Hybrid DF Num Mu                     = +6.00000000e+00 
+Hybrid DF Num GaussianRandom         = +2.00000000e+00 
+Hybrid DF Tolerance                  = +1.00000000e-20 
+EXX div type                         = 1               
+Subblock size (sbSize) in PPCG       = 1               
+
+XC_LDA_XC_TETER93  XCId = 20
+
+Computing the local pseudopotential
+Time for iterCharge        = 4  timeCharge        = 0.0019613146
+Time for CalculatePseudoCharge  = 0.0019887537
+Time for CalculatePseudoCharge comm  = 0.0025028451
+Time for no Vlocal pseudopotential 0.0062361527
+Sum of Pseudocharge                          = +3.20000000e+01 
+Number of Occupied States                    = 16              
+After adjustment, Sum of Pseudocharge        = +3.20000000e+01 
+Computing the non-local pseudopotential
+Time for iterNonlocal        = 4  timeNonlocal        = 0.0068552042
+Time for CalculateNonlocalPP  = 0.0068555237
+Total number of nonlocal pseudopotential = 40              
+Time for CalculateNonlocalPP comm = 0.015506522
+Time for nonlocal pseudopotential 0.022374846
+Time for calculating the pseudopotential for the Hamiltonian = 0.028663239 [s]
+Spinor setup finished.
+Eigensolver setup finished .
+Generating initial density through linear combination of pseudocharges.
+Initial density. Sum of density      = +5.20378270e+01 
+Rescaled density. Sum of density      = +3.20000000e+01 
+SCF setup finished .
+ 
+Time for computing total xc energy in XC is 1.6089529e-05 [s]
+
+
+*********************************************************************
+Starting regular SCF iteration.
+*********************************************************************
+
+
+*********************************************************************
+SCF iteration # 1
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045696134
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0043018572
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058096745
+Time for iterOther        = 1  timeOther        = 0.0021526632
+Time for psi.AddMultSpinorFineR2C is 0.012741337 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044980273
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0045640506
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057266927
+Time for iterOther        = 1  timeOther        = 0.0017316993
+Time for psi.AddMultSpinorFineR2C is 0.012492465 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044698687
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042832261
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005710572
+Time for iterOther        = 1  timeOther        = 0.0015781196
+Time for psi.AddMultSpinorFineR2C is 0.012029564 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.0004477324
+Time for iterFFTFine      = 40  timeFFTFine      = 0.004291778
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057077026
+Time for iterOther        = 1  timeOther        = 0.001571402
+Time for psi.AddMultSpinorFineR2C is 0.012028384 [s]
+
+Time for Xtemp in PWDFT is 3.6729965e-05
+
+Time for resNorm in PWDFT is 3.6879908e-05
+
+Time for resMax and resMin in PWDFT is 3.7997961e-07
+
+
+After 3 PPCG iterations the min res norm is 0.22220924. The max res norm is 0.50428425
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0040932479
+Time for iterGemmN        = 655  timeGemmN        = 0.0032150964
+Time for iterBcast        = 7  timeBcast        = 3.6209822e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00075759226
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0076509551
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00039763097
+Time for iterSpinor       = 7  timeSpinor       = 0.051508476
+Time for iterTrsm         = 7  timeTrsm         = 0.0022831145
+Time for iterPotrf        = 3  timePotrf        = 2.8050505e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.0002534003
+Time for iterSygvd        = 120  timeSygvd        = 0.00050633773
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00039843144
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.026917914
+Time for iterOther        = 14  timeOther        = 0.00045268051
+Time for PPCG in PWDFT is 0.099659794
+
+
+Time for the eigensolver is 0.099971895 [s]
+
+Time for ham.EigVal() in PWDFT is 2.5499612e-06 [s]
+
+Time for computing occupation rate in PWDFT is 2.0610634e-05 [s]
+
+Raw data, sum of density          = 31.999408
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0075838356 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5330501e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083546154 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00059140148 [s]
+
+Time for computing total potential in PWDFT is 2.1649525e-05 [s]
+
+Time for computing energy in PWDFT is 3.9680395e-05 [s]
+
+band#    = 0    eigval   = +1.41506880e-01 resval   = +5.04284246e-01 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = +2.82491814e-01 resval   = +2.52335111e-01 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = +2.85259525e-01 resval   = +2.81705164e-01 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = +2.89983248e-01 resval   = +3.27645997e-01 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = +2.96349982e-01 resval   = +3.60078705e-01 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = +3.14642879e-01 resval   = +4.16338283e-01 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = +3.23175047e-01 resval   = +4.98831393e-01 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +4.56701393e-01 resval   = +2.58438816e-01 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +4.60630665e-01 resval   = +2.57205056e-01 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +4.62236050e-01 resval   = +2.66916114e-01 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +4.65684279e-01 resval   = +2.81018323e-01 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +4.67264239e-01 resval   = +3.41574170e-01 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +4.77322056e-01 resval   = +3.59160950e-01 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +5.31041691e-01 resval   = +2.22209237e-01 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +5.35298375e-01 resval   = +2.49188704e-01 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +5.43212281e-01 resval   = +3.03741857e-01 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +5.51669121e-01 resval   = +2.97310944e-01 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +5.56777948e-01 resval   = +4.01670872e-01 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +5.58664539e-01 resval   = +3.37411272e-01 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +6.41816131e-01 resval   = +2.30858954e-01 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +6.57750797e-01 resval   = +3.36447970e-01 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +6.64904416e-01 resval   = +2.86835530e-01 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +6.75677034e-01 resval   = +3.93852728e-01 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +6.81384792e-01 resval   = +3.88297912e-01 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +7.16589918e-01 resval   = +3.34027460e-01 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +7.69735520e-01 resval   = +3.27630598e-01 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +8.74877031e-01 resval   = +3.77095383e-01 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +8.96116301e-01 resval   = +2.87233324e-01 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +9.10703511e-01 resval   = +2.68323655e-01 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +9.48680896e-01 resval   = +3.10231457e-01 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +9.70377530e-01 resval   = +2.65275589e-01 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +1.03205270e+00 resval   = +2.59647761e-01 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +1.04948116e+00 resval   = +2.85118268e-01 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +1.05951364e+00 resval   = +2.74777411e-01 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +1.06941582e+00 resval   = +2.70983400e-01 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +1.08371908e+00 resval   = +2.94792478e-01 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +1.09616412e+00 resval   = +2.79837492e-01 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +1.16301161e+00 resval   = +3.04896217e-01 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +1.17890927e+00 resval   = +3.05246904e-01 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +1.23988526e+00 resval   = +2.83301107e-01 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -1.99170758e+01 [au]  
+Efree             = -1.99170758e+01 [au]  
+EfreeHarris       = -9.75795486e+01 [au]  
+Ekin              = +1.26656008e+01 [au]  
+Ehart             = -1.92725728e+02 [au]  
+EVxc              = -1.16535663e+01 [au]  
+Exc               = -8.94167596e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.25826766e+01 [au]  
+Fermi             = +5.43483748e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +1.47815585e+01 [eV]  
+LUMO              = +1.50116809e+01 [eV]  
+norm(out-in)/norm(in) = +1.84918352e+00 
+Efree diff per atom   = +9.70780910e+00 
+Time for computing potential mixing in PWDFT is 0.001161362 [s]
+
+Total wall clock time for this SCF iteration = 0.11040756 [s]
+
+*********************************************************************
+SCF iteration # 2
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044893054
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042813369
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057165925
+Time for iterOther        = 1  timeOther        = 0.001683305
+Time for psi.AddMultSpinorFineR2C is 0.012143805 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044686394
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042899172
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057061296
+Time for iterOther        = 1  timeOther        = 0.0015644836
+Time for psi.AddMultSpinorFineR2C is 0.012015065 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044774171
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042691296
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057152202
+Time for iterOther        = 1  timeOther        = 0.001568113
+Time for psi.AddMultSpinorFineR2C is 0.012009325 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044764858
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042842487
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057001221
+Time for iterOther        = 1  timeOther        = 0.0015588054
+Time for psi.AddMultSpinorFineR2C is 0.012000105 [s]
+
+Time for Xtemp in PWDFT is 3.6539976e-05
+
+Time for resNorm in PWDFT is 3.6899932e-05
+
+Time for resMax and resMin in PWDFT is 3.9022416e-07
+
+
+After 3 PPCG iterations the min res norm is 0.02671285. The max res norm is 0.10030163
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037567373
+Time for iterGemmN        = 655  timeGemmN        = 0.0031466223
+Time for iterBcast        = 7  timeBcast        = 3.2740645e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00025097234
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028508557
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00017096987
+Time for iterSpinor       = 7  timeSpinor       = 0.050206812
+Time for iterTrsm         = 7  timeTrsm         = 0.0021808338
+Time for iterPotrf        = 3  timePotrf        = 2.3619737e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00015094038
+Time for iterSygvd        = 120  timeSygvd        = 0.00022299774
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00018426031
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00040458422
+Time for iterOther        = 14  timeOther        = 0.00041415123
+Time for PPCG in PWDFT is 0.064327422
+
+
+Time for the eigensolver is 0.064604143 [s]
+
+Time for ham.EigVal() in PWDFT is 5.4994598e-07 [s]
+
+Time for computing occupation rate in PWDFT is 3.289897e-06 [s]
+
+Raw data, sum of density          = 31.999987
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064165131 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5310012e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083044171 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058177067 [s]
+
+Time for computing total potential in PWDFT is 2.0250212e-05 [s]
+
+Time for computing energy in PWDFT is 2.1940097e-05 [s]
+
+band#    = 0    eigval   = -1.20190526e-01 resval   = +5.88152626e-02 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = +1.78300736e-02 resval   = +3.86488177e-02 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = +2.27962914e-02 resval   = +4.98679385e-02 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = +3.22412680e-02 resval   = +4.37232162e-02 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = +4.67631155e-02 resval   = +3.34541173e-02 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = +4.94405642e-02 resval   = +3.30526966e-02 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = +5.45988504e-02 resval   = +3.18955980e-02 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.94763612e-01 resval   = +4.10923211e-02 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.98664007e-01 resval   = +3.11380441e-02 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +2.11105818e-01 resval   = +4.10571089e-02 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +2.13511089e-01 resval   = +4.78446842e-02 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +2.20181441e-01 resval   = +3.83818456e-02 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +2.22079846e-01 resval   = +4.40006744e-02 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +3.13241108e-01 resval   = +5.08518950e-02 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +3.14855728e-01 resval   = +4.21670528e-02 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +3.18247825e-01 resval   = +6.21549321e-02 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +3.52645317e-01 resval   = +4.75541040e-02 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +3.58321280e-01 resval   = +4.75240074e-02 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +3.59510908e-01 resval   = +4.99296492e-02 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +3.60676909e-01 resval   = +5.10948369e-02 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +3.64613008e-01 resval   = +4.86740686e-02 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +3.69360813e-01 resval   = +4.59579221e-02 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +4.25715743e-01 resval   = +2.67128495e-02 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +4.27978234e-01 resval   = +2.68553664e-02 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +4.28271517e-01 resval   = +3.22146631e-02 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +5.19213177e-01 resval   = +1.00301631e-01 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +6.01938771e-01 resval   = +5.60027031e-02 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +6.07697450e-01 resval   = +7.47939369e-02 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +6.55743846e-01 resval   = +5.48275000e-02 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +7.23069149e-01 resval   = +7.15017552e-02 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +7.28177776e-01 resval   = +7.29900070e-02 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +7.37530164e-01 resval   = +7.44235906e-02 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +7.41679782e-01 resval   = +6.52976924e-02 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +7.44847937e-01 resval   = +6.67881496e-02 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +7.50255328e-01 resval   = +6.58345867e-02 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +7.55318386e-01 resval   = +6.25273046e-02 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +7.59568507e-01 resval   = +5.38709892e-02 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +7.65880906e-01 resval   = +6.99006109e-02 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +7.77659881e-01 resval   = +7.97120293e-02 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +7.94080070e-01 resval   = +8.71247443e-02 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -2.98791009e+01 [au]  
+Efree             = -2.98791009e+01 [au]  
+EfreeHarris       = -2.79624164e+01 [au]  
+Ekin              = +4.62026022e+00 [au]  
+Ehart             = -1.90532188e+02 [au]  
+EVxc              = -1.28046174e+01 [au]  
+Exc               = -9.81587215e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44993611e+01 [au]  
+Fermi             = +3.33750522e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +8.65996410e+00 [eV]  
+LUMO              = +9.59596748e+00 [eV]  
+norm(out-in)/norm(in) = +1.69031854e-01 
+Efree diff per atom   = +2.39585559e-01 
+Time for computing potential mixing in PWDFT is 0.001351703 [s]
+
+Total wall clock time for this SCF iteration = 0.073990452 [s]
+
+*********************************************************************
+SCF iteration # 3
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044794381
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042565581
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057835719
+Time for iterOther        = 1  timeOther        = 0.0016799509
+Time for psi.AddMultSpinorFineR2C is 0.012182875 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045739906
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042597703
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057795821
+Time for iterOther        = 1  timeOther        = 0.0015845532
+Time for psi.AddMultSpinorFineR2C is 0.012088194 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044638105
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042809588
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057616308
+Time for iterOther        = 1  timeOther        = 0.0015720841
+Time for psi.AddMultSpinorFineR2C is 0.012071094 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045249378
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042755664
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005775691
+Time for iterOther        = 1  timeOther        = 0.0015695533
+Time for psi.AddMultSpinorFineR2C is 0.012082295 [s]
+
+Time for Xtemp in PWDFT is 3.6660116e-05
+
+Time for resNorm in PWDFT is 3.6910176e-05
+
+Time for resMax and resMin in PWDFT is 4.0978193e-07
+
+
+After 3 PPCG iterations the min res norm is 0.0050429163. The max res norm is 0.10738379
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037481682
+Time for iterGemmN        = 655  timeGemmN        = 0.0031585777
+Time for iterBcast        = 7  timeBcast        = 3.0329917e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.0002394598
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028312663
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016999012
+Time for iterSpinor       = 7  timeSpinor       = 0.050473054
+Time for iterTrsm         = 7  timeTrsm         = 0.0021848548
+Time for iterPotrf        = 3  timePotrf        = 2.2499822e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014378969
+Time for iterSygvd        = 120  timeSygvd        = 0.00022298098
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017545046
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039774459
+Time for iterOther        = 14  timeOther        = 0.00041604135
+Time for PPCG in PWDFT is 0.064606863
+
+
+Time for the eigensolver is 0.064846033 [s]
+
+Time for ham.EigVal() in PWDFT is 5.4948032e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.1597371e-06 [s]
+
+Raw data, sum of density          = 31.999981
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064461133 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5200116e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083175162 [s]
+
+Time for computing Hartree potential in PWDFT is 0.0005792412 [s]
+
+Time for computing total potential in PWDFT is 2.0550098e-05 [s]
+
+Time for computing energy in PWDFT is 2.2020191e-05 [s]
+
+band#    = 0    eigval   = -1.52444284e-01 resval   = +7.43692098e-03 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -6.19924662e-03 resval   = +6.27333660e-03 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -5.10488949e-03 resval   = +6.34376592e-03 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -7.24359026e-04 resval   = +5.56219670e-03 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = +2.95812763e-03 resval   = +6.44869000e-03 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = +1.61232188e-02 resval   = +5.04291630e-03 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = +1.99047482e-02 resval   = +5.83773199e-03 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.77078045e-01 resval   = +5.39734018e-03 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.79539643e-01 resval   = +6.08366472e-03 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.81598758e-01 resval   = +6.38466830e-03 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.84153429e-01 resval   = +5.45017446e-03 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.87787562e-01 resval   = +5.88001063e-03 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.88802151e-01 resval   = +6.22524761e-03 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.89842341e-01 resval   = +7.02007874e-03 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.90343424e-01 resval   = +5.53220113e-03 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.92690537e-01 resval   = +7.42479843e-03 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +3.09678630e-01 resval   = +5.75776994e-03 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +3.11760574e-01 resval   = +6.50940426e-03 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +3.19378471e-01 resval   = +8.68423986e-03 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +3.21144372e-01 resval   = +7.30213605e-03 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +3.23221394e-01 resval   = +7.18399548e-03 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +3.23765879e-01 resval   = +7.95177552e-03 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.88456180e-01 resval   = +6.88738447e-03 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.89709756e-01 resval   = +6.60905673e-03 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.89957888e-01 resval   = +8.96125075e-03 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +4.40472279e-01 resval   = +9.08288608e-03 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.73095489e-01 resval   = +2.35122109e-02 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.73884808e-01 resval   = +2.31522965e-02 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.91274049e-01 resval   = +2.31127949e-02 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.74051546e-01 resval   = +5.95669042e-02 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.76190221e-01 resval   = +7.16786790e-02 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.81121203e-01 resval   = +8.02780058e-02 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.83807372e-01 resval   = +7.00055381e-02 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.91351842e-01 resval   = +9.36944210e-02 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.92669339e-01 resval   = +8.53560196e-02 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.94876958e-01 resval   = +6.01622483e-02 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +7.07315194e-01 resval   = +7.36997363e-02 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +7.10004123e-01 resval   = +9.86225581e-02 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +7.13888231e-01 resval   = +1.07383791e-01 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +7.22906601e-01 resval   = +9.93748093e-02 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.08206381e+01 [au]  
+Efree             = -3.08206381e+01 [au]  
+EfreeHarris       = -3.08066627e+01 [au]  
+Ekin              = +3.69269841e+00 [au]  
+Ehart             = -1.90530261e+02 [au]  
+EVxc              = -1.27546987e+01 [au]  
+Exc               = -9.77800133e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.45133365e+01 [au]  
+Fermi             = +3.00011027e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.96451488e+00 [eV]  
+LUMO              = +8.42678443e+00 [eV]  
+norm(out-in)/norm(in) = +8.57909392e-02 
+Efree diff per atom   = +1.74693071e-03 
+Time for computing potential mixing in PWDFT is 0.0014016125 [s]
+
+Total wall clock time for this SCF iteration = 0.074310612 [s]
+
+*********************************************************************
+SCF iteration # 4
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044865394
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042880494
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058148126
+Time for iterOther        = 1  timeOther        = 0.0016790391
+Time for psi.AddMultSpinorFineR2C is 0.012244955 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045123138
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042627314
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058037243
+Time for iterOther        = 1  timeOther        = 0.0015848777
+Time for psi.AddMultSpinorFineR2C is 0.012109375 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044804299
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042911866
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057869623
+Time for iterOther        = 1  timeOther        = 0.0015682732
+Time for psi.AddMultSpinorFineR2C is 0.012103355 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044705393
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042759208
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057911733
+Time for iterOther        = 1  timeOther        = 0.0015692669
+Time for psi.AddMultSpinorFineR2C is 0.012093105 [s]
+
+Time for Xtemp in PWDFT is 3.6580022e-05
+
+Time for resNorm in PWDFT is 3.6899932e-05
+
+Time for resMax and resMin in PWDFT is 3.9022416e-07
+
+
+After 3 PPCG iterations the min res norm is 0.0011304042. The max res norm is 0.056244385
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037430106
+Time for iterGemmN        = 655  timeGemmN        = 0.0031377128
+Time for iterBcast        = 7  timeBcast        = 2.962118e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00024696952
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028080861
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016584992
+Time for iterSpinor       = 7  timeSpinor       = 0.050593804
+Time for iterTrsm         = 7  timeTrsm         = 0.0021771044
+Time for iterPotrf        = 3  timePotrf        = 2.1629967e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014542043
+Time for iterSygvd        = 120  timeSygvd        = 0.00021754252
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017604139
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039433315
+Time for iterOther        = 14  timeOther        = 0.00041259127
+Time for PPCG in PWDFT is 0.064650913
+
+
+Time for the eigensolver is 0.064894073 [s]
+
+Time for ham.EigVal() in PWDFT is 5.7043508e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.9297004e-06 [s]
+
+Raw data, sum of density          = 31.99998
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064111534 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5209895e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083519146 [s]
+
+Time for computing Hartree potential in PWDFT is 0.0005769711 [s]
+
+Time for computing total potential in PWDFT is 2.408959e-05 [s]
+
+Time for computing energy in PWDFT is 2.3609959e-05 [s]
+
+band#    = 0    eigval   = -1.62571907e-01 resval   = +1.48444236e-03 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -9.27965234e-03 resval   = +1.65044630e-03 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -9.01574373e-03 resval   = +1.81151784e-03 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -7.98567435e-03 resval   = +1.54474685e-03 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -6.73546122e-03 resval   = +1.62641230e-03 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -6.10621209e-03 resval   = +1.62792866e-03 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -5.54211540e-03 resval   = +1.85051828e-03 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.71554401e-01 resval   = +1.95805397e-03 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.71882155e-01 resval   = +1.45059474e-03 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.73271807e-01 resval   = +1.37532383e-03 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.73413627e-01 resval   = +1.26410340e-03 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.75044678e-01 resval   = +1.24743855e-03 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.75251244e-01 resval   = +1.13040417e-03 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.80713417e-01 resval   = +2.15710340e-03 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.81282204e-01 resval   = +2.62244471e-03 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.81422919e-01 resval   = +2.06113382e-03 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +3.00559396e-01 resval   = +1.65824579e-03 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +3.01068925e-01 resval   = +1.74842162e-03 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +3.01732968e-01 resval   = +1.70277456e-03 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +3.02175599e-01 resval   = +2.80906673e-03 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +3.03970933e-01 resval   = +2.07050022e-03 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +3.04196500e-01 resval   = +1.66993990e-03 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.73684974e-01 resval   = +1.97549043e-03 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.73773660e-01 resval   = +2.11216845e-03 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.73898681e-01 resval   = +1.51254539e-03 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +4.12119705e-01 resval   = +2.36937680e-03 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.64337810e-01 resval   = +5.46339196e-03 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.64392126e-01 resval   = +6.75031609e-03 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.67780603e-01 resval   = +4.92796737e-03 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.54955514e-01 resval   = +3.79728511e-02 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.56350495e-01 resval   = +2.70915080e-02 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.57471730e-01 resval   = +3.49557379e-02 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.59774687e-01 resval   = +5.62443854e-02 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.62589430e-01 resval   = +4.88705485e-02 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.63848554e-01 resval   = +4.26606053e-02 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.86119252e-01 resval   = +2.82839101e-02 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.86488068e-01 resval   = +2.90012306e-02 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.88437271e-01 resval   = +4.40349713e-02 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.90688081e-01 resval   = +2.88806995e-02 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.91064367e-01 resval   = +3.89461642e-02 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.11536954e+01 [au]  
+Efree             = -3.11536954e+01 [au]  
+EfreeHarris       = -3.11601372e+01 [au]  
+Ekin              = +3.35319937e+00 [au]  
+Ehart             = -1.90537725e+02 [au]  
+EVxc              = -1.27505242e+01 [au]  
+Exc               = -9.77484896e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.45068948e+01 [au]  
+Fermi             = +2.90920800e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.65790741e+00 [eV]  
+LUMO              = +8.17863744e+00 [eV]  
+norm(out-in)/norm(in) = +2.17188178e-02 
+Efree diff per atom   = +8.05219576e-04 
+Time for computing potential mixing in PWDFT is 0.0014788136 [s]
+
+Total wall clock time for this SCF iteration = 0.074409033 [s]
+
+*********************************************************************
+SCF iteration # 5
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044868048
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042838785
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057896446
+Time for iterOther        = 1  timeOther        = 0.0016708015
+Time for psi.AddMultSpinorFineR2C is 0.012206675 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044754986
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042745317
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057914942
+Time for iterOther        = 1  timeOther        = 0.0015928387
+Time for psi.AddMultSpinorFineR2C is 0.012113965 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044717966
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042828093
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057816114
+Time for iterOther        = 1  timeOther        = 0.0015855338
+Time for psi.AddMultSpinorFineR2C is 0.012106244 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045117876
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042643109
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005795572
+Time for iterOther        = 1  timeOther        = 0.001579273
+Time for psi.AddMultSpinorFineR2C is 0.012099085 [s]
+
+Time for Xtemp in PWDFT is 4.1240361e-05
+
+Time for resNorm in PWDFT is 3.6850572e-05
+
+Time for resMax and resMin in PWDFT is 3.5017729e-07
+
+
+After 3 PPCG iterations the min res norm is 0.00042650136. The max res norm is 0.043713237
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.003750273
+Time for iterGemmN        = 655  timeGemmN        = 0.0031405613
+Time for iterBcast        = 7  timeBcast        = 2.932176e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00024604006
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028233556
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.0001666001
+Time for iterSpinor       = 7  timeSpinor       = 0.050584424
+Time for iterTrsm         = 7  timeTrsm         = 0.0021774042
+Time for iterPotrf        = 3  timePotrf        = 2.0320062e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014661998
+Time for iterSygvd        = 120  timeSygvd        = 0.00021641888
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017573033
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039060041
+Time for iterOther        = 14  timeOther        = 0.00041748164
+Time for PPCG in PWDFT is 0.064685992
+
+
+Time for the eigensolver is 0.064920963 [s]
+
+Time for ham.EigVal() in PWDFT is 5.0012022e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.6498379e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064233635 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5200116e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00082957186 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058210082 [s]
+
+Time for computing total potential in PWDFT is 2.114987e-05 [s]
+
+Time for computing energy in PWDFT is 2.2940338e-05 [s]
+
+band#    = 0    eigval   = -1.68618525e-01 resval   = +5.80804787e-04 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.51077502e-02 resval   = +7.40628802e-04 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.42421315e-02 resval   = +8.66480642e-04 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.40259451e-02 resval   = +7.69482003e-04 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.26757708e-02 resval   = +5.82245102e-04 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.20452649e-02 resval   = +8.31917975e-04 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.15981388e-02 resval   = +6.83336876e-04 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.66932103e-01 resval   = +4.67763834e-04 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67159864e-01 resval   = +4.83447576e-04 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.68550791e-01 resval   = +5.04837207e-04 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.68734496e-01 resval   = +5.85057889e-04 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.69562770e-01 resval   = +4.26501358e-04 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.69738956e-01 resval   = +4.68404913e-04 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.77229591e-01 resval   = +5.93209293e-04 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.77289363e-01 resval   = +5.73358243e-04 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.77350180e-01 resval   = +5.31433732e-04 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91784766e-01 resval   = +4.97872845e-04 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.92057506e-01 resval   = +5.39932209e-04 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.92757843e-01 resval   = +5.27502242e-04 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.93625910e-01 resval   = +4.96517290e-04 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.94414938e-01 resval   = +4.57026010e-04 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.95076358e-01 resval   = +4.70864555e-04 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.66662602e-01 resval   = +7.00552472e-04 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.66672293e-01 resval   = +6.60949073e-04 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.66685267e-01 resval   = +4.92397501e-04 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.99020178e-01 resval   = +6.24001269e-04 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.54485160e-01 resval   = +1.59598853e-03 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.59324949e-01 resval   = +1.60686261e-03 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.59330257e-01 resval   = +1.46959822e-03 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44918044e-01 resval   = +1.95181265e-02 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.45203069e-01 resval   = +1.61346912e-02 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.45421582e-01 resval   = +1.60838048e-02 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.45987079e-01 resval   = +4.37132372e-02 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.48118177e-01 resval   = +1.87393583e-02 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.49060836e-01 resval   = +3.97743848e-02 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.79055961e-01 resval   = +6.27541262e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.79576682e-01 resval   = +6.30998106e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.80938394e-01 resval   = +1.07619832e-02 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.81239386e-01 resval   = +9.70846749e-03 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.81619968e-01 resval   = +1.45833154e-02 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13057671e+01 [au]  
+Efree             = -3.13057671e+01 [au]  
+EfreeHarris       = -3.13184256e+01 [au]  
+Ekin              = +3.18846917e+00 [au]  
+Ehart             = -1.90554679e+02 [au]  
+EVxc              = -1.27326608e+01 [au]  
+Exc               = -9.76128133e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44942363e+01 [au]  
+Fermi             = +2.84537064e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.54708253e+00 [eV]  
+LUMO              = +7.93986761e+00 [eV]  
+norm(out-in)/norm(in) = +1.00664119e-02 
+Efree diff per atom   = +1.58231579e-03 
+Time for computing potential mixing in PWDFT is 0.0015207934 [s]
+
+Total wall clock time for this SCF iteration = 0.074485832 [s]
+
+*********************************************************************
+SCF iteration # 6
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045473035
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042757876
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057892809
+Time for iterOther        = 1  timeOther        = 0.0016881558
+Time for psi.AddMultSpinorFineR2C is 0.012221535 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044714473
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0043028682
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057707699
+Time for iterOther        = 1  timeOther        = 0.0015836121
+Time for psi.AddMultSpinorFineR2C is 0.012111865 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045127328
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042765196
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005767962
+Time for iterOther        = 1  timeOther        = 0.0015876698
+Time for psi.AddMultSpinorFineR2C is 0.012092645 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044778222
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042994618
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057669114
+Time for iterOther        = 1  timeOther        = 0.0015937691
+Time for psi.AddMultSpinorFineR2C is 0.012117295 [s]
+
+Time for Xtemp in PWDFT is 3.6460347e-05
+
+Time for resNorm in PWDFT is 3.6830083e-05
+
+Time for resMax and resMin in PWDFT is 3.6973506e-07
+
+
+After 3 PPCG iterations the min res norm is 0.00011610799. The max res norm is 0.018101648
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037634792
+Time for iterGemmN        = 655  timeGemmN        = 0.0031507206
+Time for iterBcast        = 7  timeBcast        = 2.9819552e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00024362048
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028206557
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016732048
+Time for iterSpinor       = 7  timeSpinor       = 0.050603024
+Time for iterTrsm         = 7  timeTrsm         = 0.0021819742
+Time for iterPotrf        = 3  timePotrf        = 2.1439977e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014659995
+Time for iterSygvd        = 120  timeSygvd        = 0.00021828758
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017751055
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.0003957795
+Time for iterOther        = 14  timeOther        = 0.00041907001
+Time for PPCG in PWDFT is 0.064737513
+
+
+Time for the eigensolver is 0.064978733 [s]
+
+Time for ham.EigVal() in PWDFT is 5.2014366e-07 [s]
+
+Time for computing occupation rate in PWDFT is 3.0095689e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064147529 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5600119e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083578145 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00057749078 [s]
+
+Time for computing total potential in PWDFT is 2.596993e-05 [s]
+
+Time for computing energy in PWDFT is 2.3739878e-05 [s]
+
+band#    = 0    eigval   = -1.69501544e-01 resval   = +1.16107992e-04 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.47450765e-02 resval   = +1.29373545e-04 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.43943803e-02 resval   = +1.36164503e-04 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.41161013e-02 resval   = +1.41195938e-04 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.40098820e-02 resval   = +1.69280556e-04 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.39058098e-02 resval   = +1.75136598e-04 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.35173840e-02 resval   = +1.56694515e-04 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67394278e-01 resval   = +1.22223461e-04 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67469151e-01 resval   = +1.55364015e-04 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67678977e-01 resval   = +1.51802634e-04 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67734195e-01 resval   = +1.50485676e-04 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67901925e-01 resval   = +1.47317211e-04 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67960600e-01 resval   = +1.75750611e-04 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76739782e-01 resval   = +1.87344849e-04 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76760093e-01 resval   = +1.65742534e-04 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76801562e-01 resval   = +1.83859233e-04 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91407762e-01 resval   = +1.56962671e-04 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91647585e-01 resval   = +1.53986676e-04 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91920092e-01 resval   = +1.72702768e-04 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91945880e-01 resval   = +1.67080186e-04 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91998787e-01 resval   = +1.46020322e-04 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.92285075e-01 resval   = +1.44900764e-04 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65628454e-01 resval   = +1.86258166e-04 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65649267e-01 resval   = +1.62783590e-04 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65663074e-01 resval   = +2.32549253e-04 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.97313958e-01 resval   = +2.19310087e-04 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.52431390e-01 resval   = +5.67314537e-04 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58540137e-01 resval   = +5.47642071e-04 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58541279e-01 resval   = +5.42067335e-04 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44272258e-01 resval   = +6.34967987e-03 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44399169e-01 resval   = +6.24204303e-03 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44408885e-01 resval   = +8.72554474e-03 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44434208e-01 resval   = +1.24130543e-02 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44744426e-01 resval   = +1.05470985e-02 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.45095142e-01 resval   = +1.81016484e-02 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.78082952e-01 resval   = +3.28694760e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.78113785e-01 resval   = +3.54680281e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.79330855e-01 resval   = +7.88435755e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79669849e-01 resval   = +2.70186789e-03 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.80031647e-01 resval   = +4.13588813e-03 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13291208e+01 [au]  
+Efree             = -3.13291208e+01 [au]  
+EfreeHarris       = -3.13297355e+01 [au]  
+Ekin              = +3.16450077e+00 [au]  
+Ehart             = -1.90555574e+02 [au]  
+EVxc              = -1.27314994e+01 [au]  
+Exc               = -9.76040041e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44936216e+01 [au]  
+Fermi             = +2.84083928e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.53215388e+00 [eV]  
+LUMO              = +7.92960880e+00 [eV]  
+norm(out-in)/norm(in) = +3.38909849e-03 
+Efree diff per atom   = +7.68371898e-05 
+Time for computing potential mixing in PWDFT is 0.0015885034 [s]
+
+Total wall clock time for this SCF iteration = 0.074609783 [s]
+
+*********************************************************************
+SCF iteration # 7
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044945814
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042750603
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057806224
+Time for iterOther        = 1  timeOther        = 0.0016729743
+Time for psi.AddMultSpinorFineR2C is 0.012192905 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044944091
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042522592
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057511199
+Time for iterOther        = 1  timeOther        = 0.0015496342
+Time for psi.AddMultSpinorFineR2C is 0.012010304 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044685835
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042847493
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057343817
+Time for iterOther        = 1  timeOther        = 0.0015633153
+Time for psi.AddMultSpinorFineR2C is 0.012039194 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044816593
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042748791
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057415506
+Time for iterOther        = 1  timeOther        = 0.0015713791
+Time for psi.AddMultSpinorFineR2C is 0.012044904 [s]
+
+Time for Xtemp in PWDFT is 3.6520418e-05
+
+Time for resNorm in PWDFT is 3.6869664e-05
+
+Time for resMax and resMin in PWDFT is 3.4971163e-07
+
+
+After 3 PPCG iterations the min res norm is 2.0762791e-05. The max res norm is 0.0098031664
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.00375919
+Time for iterGemmN        = 655  timeGemmN        = 0.0031405729
+Time for iterBcast        = 7  timeBcast        = 2.9329676e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022604968
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028127665
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016686041
+Time for iterSpinor       = 7  timeSpinor       = 0.050327593
+Time for iterTrsm         = 7  timeTrsm         = 0.0021800743
+Time for iterPotrf        = 3  timePotrf        = 2.1470245e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013854029
+Time for iterSygvd        = 120  timeSygvd        = 0.0002148198
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016892003
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039043324
+Time for iterOther        = 14  timeOther        = 0.00041570095
+Time for PPCG in PWDFT is 0.064412022
+
+
+Time for the eigensolver is 0.064641213 [s]
+
+Time for ham.EigVal() in PWDFT is 5.0012022e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.1904707e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064137233 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5479978e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083235186 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058203144 [s]
+
+Time for computing total potential in PWDFT is 1.9779895e-05 [s]
+
+Time for computing energy in PWDFT is 2.3810659e-05 [s]
+
+band#    = 0    eigval   = -1.69693780e-01 resval   = +2.07627905e-05 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.43765518e-02 resval   = +3.45361534e-05 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.43211312e-02 resval   = +3.15435475e-05 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.43164811e-02 resval   = +3.71118495e-05 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.42765308e-02 resval   = +3.64099339e-05 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.42302399e-02 resval   = +3.71502249e-05 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.42039874e-02 resval   = +3.78127627e-05 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67476894e-01 resval   = +3.97045879e-05 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67490288e-01 resval   = +5.70753078e-05 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67514363e-01 resval   = +5.10679561e-05 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67517080e-01 resval   = +3.57983680e-05 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67534213e-01 resval   = +4.54757008e-05 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67553641e-01 resval   = +4.57597264e-05 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76610773e-01 resval   = +6.06974674e-05 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76632394e-01 resval   = +5.72516587e-05 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76657231e-01 resval   = +3.73930760e-05 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91488067e-01 resval   = +7.31974939e-05 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91503455e-01 resval   = +5.56680476e-05 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91526720e-01 resval   = +4.36159966e-05 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91530571e-01 resval   = +3.75814889e-05 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91601160e-01 resval   = +4.06332224e-05 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91630339e-01 resval   = +6.34374843e-05 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65417539e-01 resval   = +6.10679373e-05 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65430634e-01 resval   = +5.91337194e-05 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65441710e-01 resval   = +7.36185469e-05 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.97037127e-01 resval   = +8.37336871e-05 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51943677e-01 resval   = +1.62482721e-04 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58346677e-01 resval   = +2.04195332e-04 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58349170e-01 resval   = +2.05035132e-04 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44117916e-01 resval   = +4.95454256e-03 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44182841e-01 resval   = +3.78198892e-03 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44206859e-01 resval   = +5.29283350e-03 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44248527e-01 resval   = +4.71999246e-03 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44261771e-01 resval   = +6.03893413e-03 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44284135e-01 resval   = +9.80316641e-03 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77710828e-01 resval   = +2.34403972e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77892874e-01 resval   = +2.47706292e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78874949e-01 resval   = +5.35634990e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79543479e-01 resval   = +1.92637874e-03 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79593204e-01 resval   = +6.12250551e-04 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13333381e+01 [au]  
+Efree             = -3.13333381e+01 [au]  
+EfreeHarris       = -3.13344852e+01 [au]  
+Ekin              = +3.15913635e+00 [au]  
+Ehart             = -1.90556916e+02 [au]  
+EVxc              = -1.27306897e+01 [au]  
+Exc               = -9.75978528e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44924745e+01 [au]  
+Fermi             = +2.84060230e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52822643e+00 [eV]  
+LUMO              = +7.93179402e+00 [eV]  
+norm(out-in)/norm(in) = +6.80566177e-04 
+Efree diff per atom   = +1.43385327e-04 
+Time for computing potential mixing in PWDFT is 0.0016929237 [s]
+
+Total wall clock time for this SCF iteration = 0.074371703 [s]
+
+*********************************************************************
+SCF iteration # 8
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045634061
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042639463
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057696025
+Time for iterOther        = 1  timeOther        = 0.0016716653
+Time for psi.AddMultSpinorFineR2C is 0.012175545 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.0004507429
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042612702
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057554026
+Time for iterOther        = 1  timeOther        = 0.0015798993
+Time for psi.AddMultSpinorFineR2C is 0.012054514 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044767326
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042920359
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057379529
+Time for iterOther        = 1  timeOther        = 0.0015659723
+Time for psi.AddMultSpinorFineR2C is 0.012052145 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044790236
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042980672
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057456233
+Time for iterOther        = 1  timeOther        = 0.0015651518
+Time for psi.AddMultSpinorFineR2C is 0.012065015 [s]
+
+Time for Xtemp in PWDFT is 3.6429614e-05
+
+Time for resNorm in PWDFT is 3.6819838e-05
+
+Time for resMax and resMin in PWDFT is 2.9057264e-07
+
+
+After 3 PPCG iterations the min res norm is 8.1113219e-06. The max res norm is 0.0077087687
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037670387
+Time for iterGemmN        = 655  timeGemmN        = 0.0031584292
+Time for iterBcast        = 7  timeBcast        = 3.0159485e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022883015
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0027950271
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016735028
+Time for iterSpinor       = 7  timeSpinor       = 0.050400511
+Time for iterTrsm         = 7  timeTrsm         = 0.002178574
+Time for iterPotrf        = 3  timePotrf        = 2.0610169e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014117034
+Time for iterSygvd        = 120  timeSygvd        = 0.00021588895
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017052889
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039807009
+Time for iterOther        = 14  timeOther        = 0.00041194027
+Time for PPCG in PWDFT is 0.064493282
+
+
+Time for the eigensolver is 0.064725463 [s]
+
+Time for ham.EigVal() in PWDFT is 5.4016709e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.1599623e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.006427173 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5610363e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.0008352818 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058246078 [s]
+
+Time for computing total potential in PWDFT is 2.146e-05 [s]
+
+Time for computing energy in PWDFT is 2.3429748e-05 [s]
+
+band#    = 0    eigval   = -1.69796494e-01 resval   = +8.11132186e-06 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44229973e-02 resval   = +1.09208558e-05 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44137655e-02 resval   = +1.11405952e-05 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.43671947e-02 resval   = +1.32602042e-05 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.43586895e-02 resval   = +1.40466228e-05 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.43410429e-02 resval   = +1.11931318e-05 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.43247966e-02 resval   = +1.22442140e-05 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67377340e-01 resval   = +1.20476611e-05 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67392573e-01 resval   = +1.39236323e-05 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67399357e-01 resval   = +1.26210810e-05 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67413762e-01 resval   = +1.21675037e-05 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67424577e-01 resval   = +1.17188323e-05 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67433850e-01 resval   = +1.07899363e-05 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76539159e-01 resval   = +1.23406826e-05 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76539789e-01 resval   = +1.15798107e-05 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76541555e-01 resval   = +1.33088505e-05 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91360820e-01 resval   = +1.34467623e-05 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91367295e-01 resval   = +1.42125640e-05 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91380464e-01 resval   = +1.29845009e-05 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91388455e-01 resval   = +1.20685251e-05 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91390482e-01 resval   = +1.23109664e-05 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91394605e-01 resval   = +1.37502743e-05 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65336146e-01 resval   = +1.46035100e-05 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65336691e-01 resval   = +1.93323434e-05 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65337518e-01 resval   = +1.47150443e-05 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.97015090e-01 resval   = +1.37728961e-05 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51687383e-01 resval   = +3.30114623e-05 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58224388e-01 resval   = +3.76156202e-05 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58225184e-01 resval   = +4.44508207e-05 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44110396e-01 resval   = +1.84363771e-03 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44116506e-01 resval   = +2.23520521e-03 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44143843e-01 resval   = +2.92700324e-03 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44157166e-01 resval   = +1.91153981e-03 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44167357e-01 resval   = +3.52321864e-03 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44184981e-01 resval   = +3.81400554e-03 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77501205e-01 resval   = +8.91701487e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77668204e-01 resval   = +4.76396324e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78670505e-01 resval   = +7.70876874e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79437333e-01 resval   = +4.91997288e-04 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79444929e-01 resval   = +2.94129387e-04 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13354462e+01 [au]  
+Efree             = -3.13354462e+01 [au]  
+EfreeHarris       = -3.13364005e+01 [au]  
+Ekin              = +3.15607396e+00 [au]  
+Ehart             = -1.90557999e+02 [au]  
+EVxc              = -1.27301538e+01 [au]  
+Exc               = -9.75937793e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44915202e+01 [au]  
+Fermi             = +2.83950304e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52507872e+00 [eV]  
+LUMO              = +7.92833145e+00 [eV]  
+norm(out-in)/norm(in) = +2.14952683e-04 
+Efree diff per atom   = +1.19285460e-04 
+Time for computing potential mixing in PWDFT is 0.0017965939 [s]
+
+Total wall clock time for this SCF iteration = 0.074577103 [s]
+
+*********************************************************************
+SCF iteration # 9
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044987351
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042907088
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058647119
+Time for iterOther        = 1  timeOther        = 0.0016940408
+Time for psi.AddMultSpinorFineR2C is 0.012314895 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00046598306
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042909551
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058360933
+Time for iterOther        = 1  timeOther        = 0.001594143
+Time for psi.AddMultSpinorFineR2C is 0.012195505 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044785719
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042747189
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058328426
+Time for iterOther        = 1  timeOther        = 0.0015891567
+Time for psi.AddMultSpinorFineR2C is 0.012153725 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044794288
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042646877
+Time for iterNonlocal     = 20  timeNonlocal     = 0.00581299
+Time for iterOther        = 1  timeOther        = 0.0015599746
+Time for psi.AddMultSpinorFineR2C is 0.012094725 [s]
+
+Time for Xtemp in PWDFT is 3.6580022e-05
+
+Time for resNorm in PWDFT is 3.680028e-05
+
+Time for resMax and resMin in PWDFT is 3.3015385e-07
+
+
+After 3 PPCG iterations the min res norm is 2.3728064e-06. The max res norm is 0.0055684744
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.003761915
+Time for iterGemmN        = 655  timeGemmN        = 0.0031485269
+Time for iterBcast        = 7  timeBcast        = 3.1349715e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00056599174
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.004660788
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016723992
+Time for iterSpinor       = 7  timeSpinor       = 0.050886015
+Time for iterTrsm         = 7  timeTrsm         = 0.002191694
+Time for iterPotrf        = 3  timePotrf        = 2.0930078e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014571054
+Time for iterSygvd        = 120  timeSygvd        = 0.000220438
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017549051
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039266935
+Time for iterOther        = 14  timeOther        = 0.00048871199
+Time for PPCG in PWDFT is 0.067266498
+
+
+Time for the eigensolver is 0.067502358 [s]
+
+Time for ham.EigVal() in PWDFT is 8.5029751e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.2598542e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.006913384 [s]
+
+ 
+Time for computing total xc energy in XC is 1.9020401e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083529158 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058130128 [s]
+
+Time for computing total potential in PWDFT is 2.5419984e-05 [s]
+
+Time for computing energy in PWDFT is 2.3489818e-05 [s]
+
+band#    = 0    eigval   = -1.69830541e-01 resval   = +2.56868419e-06 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44057897e-02 resval   = +3.50513435e-06 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44051817e-02 resval   = +4.31240675e-06 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44038141e-02 resval   = +3.35310164e-06 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44021143e-02 resval   = +3.93383847e-06 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44011690e-02 resval   = +2.37280638e-06 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.43994924e-02 resval   = +2.96700975e-06 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67369707e-01 resval   = +3.74769388e-06 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67369868e-01 resval   = +3.43230071e-06 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67371351e-01 resval   = +3.55409797e-06 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67371745e-01 resval   = +3.20993581e-06 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67373206e-01 resval   = +2.73823305e-06 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67374363e-01 resval   = +2.55157520e-06 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76503621e-01 resval   = +4.22658189e-06 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76504980e-01 resval   = +4.44203235e-06 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76505486e-01 resval   = +4.79099985e-06 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91332163e-01 resval   = +4.50109731e-06 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91334206e-01 resval   = +4.58497247e-06 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91336738e-01 resval   = +3.90879267e-06 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91337952e-01 resval   = +3.89121383e-06 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91339479e-01 resval   = +3.72298391e-06 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91341836e-01 resval   = +3.89174768e-06 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65306710e-01 resval   = +4.27404386e-06 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65307025e-01 resval   = +5.27663660e-06 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65307604e-01 resval   = +4.10677442e-06 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96994011e-01 resval   = +4.16021720e-06 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51624674e-01 resval   = +1.19011179e-05 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58188673e-01 resval   = +8.88991098e-06 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58189126e-01 resval   = +1.17988144e-05 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44113725e-01 resval   = +7.00857240e-04 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44115088e-01 resval   = +9.19456084e-04 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44117335e-01 resval   = +1.08133508e-03 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44118244e-01 resval   = +3.44763139e-04 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44118744e-01 resval   = +1.66631259e-03 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44124258e-01 resval   = +2.87140056e-03 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77449065e-01 resval   = +2.07510166e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77602252e-01 resval   = +2.39472528e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78563088e-01 resval   = +5.56847440e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79390249e-01 resval   = +2.31180746e-04 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79391077e-01 resval   = +1.18145338e-04 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13364194e+01 [au]  
+Efree             = -3.13364194e+01 [au]  
+EfreeHarris       = -3.13365277e+01 [au]  
+Ekin              = +3.15499245e+00 [au]  
+Ehart             = -1.90558123e+02 [au]  
+EVxc              = -1.27300881e+01 [au]  
+Exc               = -9.75932794e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44914119e+01 [au]  
+Fermi             = +2.83918571e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52409724e+00 [eV]  
+LUMO              = +7.92755164e+00 [eV]  
+norm(out-in)/norm(in) = +8.03356230e-05 
+Efree diff per atom   = +1.35394383e-05 
+Time for computing potential mixing in PWDFT is 0.001918504 [s]
+
+Total wall clock time for this SCF iteration = 0.07796628 [s]
+
+*********************************************************************
+SCF iteration # 10
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045695342
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0051845284
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0062015415
+Time for iterOther        = 1  timeOther        = 0.0019136448
+Time for psi.AddMultSpinorFineR2C is 0.013782368 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045607239
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042742775
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058934907
+Time for iterOther        = 1  timeOther        = 0.0015965845
+Time for psi.AddMultSpinorFineR2C is 0.012228495 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044816174
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042847414
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058968845
+Time for iterOther        = 1  timeOther        = 0.0015924871
+Time for psi.AddMultSpinorFineR2C is 0.012231415 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045179203
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042705201
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058996631
+Time for iterOther        = 1  timeOther        = 0.00159196
+Time for psi.AddMultSpinorFineR2C is 0.012222636 [s]
+
+Time for Xtemp in PWDFT is 3.6530197e-05
+
+Time for resNorm in PWDFT is 3.684964e-05
+
+Time for resMax and resMin in PWDFT is 3.7020072e-07
+
+
+After 3 PPCG iterations the min res norm is 1.1417278e-06. The max res norm is 0.0078680747
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0038527297
+Time for iterGemmN        = 655  timeGemmN        = 0.003350372
+Time for iterBcast        = 7  timeBcast        = 3.1599775e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00025000237
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.00385617
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016821083
+Time for iterSpinor       = 7  timeSpinor       = 0.052543888
+Time for iterTrsm         = 7  timeTrsm         = 0.0021773744
+Time for iterPotrf        = 3  timePotrf        = 2.5429297e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.0001433203
+Time for iterSygvd        = 120  timeSygvd        = 0.0002287617
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017785095
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.0005791341
+Time for iterOther        = 14  timeOther        = 0.00041776011
+Time for PPCG in PWDFT is 0.06822135
+
+
+Time for the eigensolver is 0.069111382 [s]
+
+Time for ham.EigVal() in PWDFT is 5.0012022e-07 [s]
+
+Time for computing occupation rate in PWDFT is 4.0400773e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0066854237 [s]
+
+ 
+Time for computing total xc energy in XC is 1.6029924e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00087308185 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00062279124 [s]
+
+Time for computing total potential in PWDFT is 8.7759923e-05 [s]
+
+Time for computing energy in PWDFT is 2.5560148e-05 [s]
+
+band#    = 0    eigval   = -1.69864607e-01 resval   = +1.75414038e-06 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44409405e-02 resval   = +1.91646628e-06 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44392586e-02 resval   = +1.64366374e-06 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44349941e-02 resval   = +1.80891682e-06 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44332524e-02 resval   = +1.66570579e-06 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44313249e-02 resval   = +1.93543849e-06 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44287538e-02 resval   = +2.17418694e-06 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67330413e-01 resval   = +1.14172780e-06 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67331679e-01 resval   = +1.64880232e-06 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67335301e-01 resval   = +1.49957940e-06 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67335500e-01 resval   = +1.63096190e-06 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67339467e-01 resval   = +1.54899572e-06 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67340030e-01 resval   = +1.80350755e-06 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76465369e-01 resval   = +1.68786931e-06 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76466416e-01 resval   = +1.80602249e-06 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76467305e-01 resval   = +1.64555173e-06 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91289476e-01 resval   = +1.82766561e-06 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91293279e-01 resval   = +1.84830438e-06 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91294871e-01 resval   = +1.60296397e-06 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91298257e-01 resval   = +1.80421341e-06 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91301844e-01 resval   = +1.53602218e-06 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91302018e-01 resval   = +1.62973780e-06 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65278873e-01 resval   = +1.42397278e-06 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65279278e-01 resval   = +1.61854668e-06 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65279717e-01 resval   = +1.60173217e-06 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96979328e-01 resval   = +1.61044038e-06 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51566898e-01 resval   = +5.46346852e-06 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58152456e-01 resval   = +4.50849635e-06 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58152519e-01 resval   = +4.25670606e-06 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44092810e-01 resval   = +4.65950642e-04 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44094428e-01 resval   = +6.54863564e-04 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44098068e-01 resval   = +5.18767326e-04 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44098145e-01 resval   = +4.53308579e-04 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44102764e-01 resval   = +5.72945180e-04 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44106358e-01 resval   = +1.29289405e-03 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77400673e-01 resval   = +8.27771393e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77540411e-01 resval   = +4.29684995e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78458615e-01 resval   = +7.86807466e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79343516e-01 resval   = +3.54141226e-05 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79347555e-01 resval   = +5.69964456e-05 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13374540e+01 [au]  
+Efree             = -3.13374540e+01 [au]  
+EfreeHarris       = -3.13375352e+01 [au]  
+Ekin              = +3.15387670e+00 [au]  
+Ehart             = -1.90558214e+02 [au]  
+EVxc              = -1.27300469e+01 [au]  
+Exc               = -9.75929655e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913307e+01 [au]  
+Fermi             = +2.83877946e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52305829e+00 [eV]  
+LUMO              = +7.92639008e+00 [eV]  
+norm(out-in)/norm(in) = +4.45515034e-05 
+Efree diff per atom   = +1.01517901e-05 
+Time for computing potential mixing in PWDFT is 0.0026161354 [s]
+
+Total wall clock time for this SCF iteration = 0.080344045 [s]
+
+*********************************************************************
+SCF iteration # 11
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045382045
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042779488
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057718791
+Time for iterOther        = 1  timeOther        = 0.001681427
+Time for psi.AddMultSpinorFineR2C is 0.012198995 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045095338
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042557884
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057400209
+Time for iterOther        = 1  timeOther        = 0.0015967321
+Time for psi.AddMultSpinorFineR2C is 0.012051335 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044766022
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042944397
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057196822
+Time for iterOther        = 1  timeOther        = 0.0015755026
+Time for psi.AddMultSpinorFineR2C is 0.012045385 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044747023
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042793653
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005710884
+Time for iterOther        = 1  timeOther        = 0.0015758253
+Time for psi.AddMultSpinorFineR2C is 0.012021984 [s]
+
+Time for Xtemp in PWDFT is 3.6450103e-05
+
+Time for resNorm in PWDFT is 3.6830083e-05
+
+Time for resMax and resMin in PWDFT is 3.403984e-07
+
+
+After 3 PPCG iterations the min res norm is 5.5151335e-07. The max res norm is 0.0054999924
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037615085
+Time for iterGemmN        = 655  timeGemmN        = 0.0031480687
+Time for iterBcast        = 7  timeBcast        = 3.0480791e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022892002
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028040763
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016863039
+Time for iterSpinor       = 7  timeSpinor       = 0.050407444
+Time for iterTrsm         = 7  timeTrsm         = 0.002182574
+Time for iterPotrf        = 3  timePotrf        = 2.0979438e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014368026
+Time for iterSygvd        = 120  timeSygvd        = 0.00021087239
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00017366093
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.0003999602
+Time for iterOther        = 14  timeOther        = 0.0004153708
+Time for PPCG in PWDFT is 0.064512852
+
+
+Time for the eigensolver is 0.064752823 [s]
+
+Time for ham.EigVal() in PWDFT is 5.4016709e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.4097972e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064290734 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5560072e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083587226 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058131106 [s]
+
+Time for computing total potential in PWDFT is 2.2140332e-05 [s]
+
+Time for computing energy in PWDFT is 2.3719855e-05 [s]
+
+band#    = 0    eigval   = -1.69872847e-01 resval   = +5.77712471e-07 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44442696e-02 resval   = +6.00713382e-07 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44436968e-02 resval   = +8.21863440e-07 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44435130e-02 resval   = +6.53730755e-07 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44430272e-02 resval   = +7.10073853e-07 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44429697e-02 resval   = +6.55758028e-07 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44424808e-02 resval   = +7.43821628e-07 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67325894e-01 resval   = +7.80340177e-07 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67326339e-01 resval   = +6.74558076e-07 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67326532e-01 resval   = +6.56340136e-07 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67326684e-01 resval   = +5.51513345e-07 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67326918e-01 resval   = +8.22285221e-07 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67327077e-01 resval   = +8.50261402e-07 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76455428e-01 resval   = +7.33890409e-07 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76455505e-01 resval   = +7.83385770e-07 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76456141e-01 resval   = +8.48242697e-07 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91288652e-01 resval   = +6.20929587e-07 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91288876e-01 resval   = +5.80502639e-07 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91289015e-01 resval   = +8.03233625e-07 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91290517e-01 resval   = +6.34120351e-07 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91290847e-01 resval   = +6.05748445e-07 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91291258e-01 resval   = +5.56778145e-07 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65272964e-01 resval   = +7.57506348e-07 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65273130e-01 resval   = +9.23259923e-07 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65273219e-01 resval   = +7.46378354e-07 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96973444e-01 resval   = +9.04764894e-07 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51558433e-01 resval   = +2.38589483e-06 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58144718e-01 resval   = +2.40704884e-06 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58144738e-01 resval   = +2.03958986e-06 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44092058e-01 resval   = +3.03742105e-04 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44092474e-01 resval   = +3.33938265e-04 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44092626e-01 resval   = +4.18468571e-04 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44092869e-01 resval   = +4.16870732e-04 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44093112e-01 resval   = +3.55640270e-04 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44093838e-01 resval   = +3.22067465e-04 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77391751e-01 resval   = +1.75633483e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77519739e-01 resval   = +2.25828648e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78389462e-01 resval   = +5.49999245e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79335215e-01 resval   = +2.57310513e-05 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79335661e-01 resval   = +1.33631460e-05 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13377744e+01 [au]  
+Efree             = -3.13377744e+01 [au]  
+EfreeHarris       = -3.13377432e+01 [au]  
+Ekin              = +3.15358743e+00 [au]  
+Ehart             = -1.90558178e+02 [au]  
+EVxc              = -1.27300655e+01 [au]  
+Exc               = -9.75931073e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913618e+01 [au]  
+Fermi             = +2.83872078e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52275449e+00 [eV]  
+LUMO              = +7.92636765e+00 [eV]  
+norm(out-in)/norm(in) = +8.71290820e-06 
+Efree diff per atom   = +3.89744233e-06 
+Time for computing potential mixing in PWDFT is 0.0018882439 [s]
+
+Total wall clock time for this SCF iteration = 0.074702103 [s]
+
+*********************************************************************
+SCF iteration # 12
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044876384
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0043006996
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057727313
+Time for iterOther        = 1  timeOther        = 0.0016887905
+Time for psi.AddMultSpinorFineR2C is 0.012225255 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045181857
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042889281
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057358113
+Time for iterOther        = 1  timeOther        = 0.0015827967
+Time for psi.AddMultSpinorFineR2C is 0.012066455 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044905255
+Time for iterFFTFine      = 40  timeFFTFine      = 0.004286333
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057308311
+Time for iterOther        = 1  timeOther        = 0.0015872279
+Time for psi.AddMultSpinorFineR2C is 0.012062065 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044841878
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042825914
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057207998
+Time for iterOther        = 1  timeOther        = 0.0015838444
+Time for psi.AddMultSpinorFineR2C is 0.012044025 [s]
+
+Time for Xtemp in PWDFT is 3.668014e-05
+
+Time for resNorm in PWDFT is 3.69302e-05
+
+Time for resMax and resMin in PWDFT is 3.897585e-07
+
+
+After 3 PPCG iterations the min res norm is 1.3582024e-07. The max res norm is 0.0078378942
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037459591
+Time for iterGemmN        = 655  timeGemmN        = 0.0031571616
+Time for iterBcast        = 7  timeBcast        = 3.0079391e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022136001
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028315065
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016790023
+Time for iterSpinor       = 7  timeSpinor       = 0.050472473
+Time for iterTrsm         = 7  timeTrsm         = 0.0021866052
+Time for iterPotrf        = 3  timePotrf        = 2.1710061e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00014142971
+Time for iterSygvd        = 120  timeSygvd        = 0.00020890543
+Time for iterMpirank0     = 5  timeMpirank0     = 0.0001721601
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00040525617
+Time for iterOther        = 14  timeOther        = 0.00041845115
+Time for PPCG in PWDFT is 0.064607292
+
+
+Time for the eigensolver is 0.064852293 [s]
+
+Time for ham.EigVal() in PWDFT is 5.8999285e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.9599684e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064378828 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5479978e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083209109 [s]
+
+Time for computing Hartree potential in PWDFT is 0.0005867118 [s]
+
+Time for computing total potential in PWDFT is 2.0369887e-05 [s]
+
+Time for computing energy in PWDFT is 2.3670029e-05 [s]
+
+band#    = 0    eigval   = -1.69876082e-01 resval   = +1.88318290e-07 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44471564e-02 resval   = +1.86056049e-07 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44470719e-02 resval   = +1.93199423e-07 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44465709e-02 resval   = +2.69937393e-07 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44463942e-02 resval   = +2.13145165e-07 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44461914e-02 resval   = +2.17916096e-07 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44460339e-02 resval   = +2.30732003e-07 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322762e-01 resval   = +1.59296788e-07 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322874e-01 resval   = +1.47465897e-07 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322991e-01 resval   = +2.52184889e-07 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67323134e-01 resval   = +1.92986994e-07 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67323242e-01 resval   = +1.87955124e-07 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67323411e-01 resval   = +1.35820244e-07 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76451477e-01 resval   = +2.01992900e-07 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76451607e-01 resval   = +2.02268308e-07 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76451638e-01 resval   = +1.76100510e-07 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285840e-01 resval   = +1.56063470e-07 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91286041e-01 resval   = +1.55762238e-07 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91286151e-01 resval   = +1.75597237e-07 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287497e-01 resval   = +2.12360542e-07 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287670e-01 resval   = +1.61003690e-07 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287803e-01 resval   = +1.49053262e-07 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270686e-01 resval   = +2.01833336e-07 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270704e-01 resval   = +1.80594256e-07 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270748e-01 resval   = +1.84878864e-07 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971738e-01 resval   = +1.60741969e-07 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51554303e-01 resval   = +4.53507066e-07 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58141482e-01 resval   = +4.26649254e-07 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58141485e-01 resval   = +4.72030330e-07 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090495e-01 resval   = +1.03067230e-04 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090810e-01 resval   = +2.23150078e-04 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090966e-01 resval   = +2.12725188e-04 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44091118e-01 resval   = +2.34732788e-04 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44091263e-01 resval   = +1.19635307e-04 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44091368e-01 resval   = +1.14585553e-04 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77386284e-01 resval   = +7.50061637e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77503019e-01 resval   = +3.90808048e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78327557e-01 resval   = +7.83789422e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79331084e-01 resval   = +6.64378348e-06 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79331222e-01 resval   = +4.06679770e-06 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13378925e+01 [au]  
+Efree             = -3.13378925e+01 [au]  
+EfreeHarris       = -3.13378866e+01 [au]  
+Ekin              = +3.15347527e+00 [au]  
+Ehart             = -1.90558171e+02 [au]  
+EVxc              = -1.27300695e+01 [au]  
+Exc               = -9.75931376e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913677e+01 [au]  
+Fermi             = +2.83868724e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52263195e+00 [eV]  
+LUMO              = +7.92629114e+00 [eV]  
+norm(out-in)/norm(in) = +2.40448903e-06 
+Efree diff per atom   = +7.36276966e-07 
+Time for computing potential mixing in PWDFT is 0.0018947739 [s]
+
+Total wall clock time for this SCF iteration = 0.074817503 [s]
+
+*********************************************************************
+SCF iteration # 13
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045028329
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042977701
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057226615
+Time for iterOther        = 1  timeOther        = 0.0016651899
+Time for psi.AddMultSpinorFineR2C is 0.012149955 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044706976
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042849882
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057110619
+Time for iterOther        = 1  timeOther        = 0.0015738448
+Time for psi.AddMultSpinorFineR2C is 0.012024174 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.0004478218
+Time for iterFFTFine      = 40  timeFFTFine      = 0.004290978
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057085436
+Time for iterOther        = 1  timeOther        = 0.0015628515
+Time for psi.AddMultSpinorFineR2C is 0.012019135 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044870051
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042955982
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057076104
+Time for iterOther        = 1  timeOther        = 0.0015604356
+Time for psi.AddMultSpinorFineR2C is 0.012021455 [s]
+
+Time for Xtemp in PWDFT is 3.6749989e-05
+
+Time for resNorm in PWDFT is 3.6980025e-05
+
+Time for resMax and resMin in PWDFT is 3.7997961e-07
+
+
+After 3 PPCG iterations the min res norm is 4.302658e-08. The max res norm is 0.0053782348
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.003752884
+Time for iterGemmN        = 655  timeGemmN        = 0.0031687547
+Time for iterBcast        = 7  timeBcast        = 2.8888695e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00021858932
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.002818007
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016757054
+Time for iterSpinor       = 7  timeSpinor       = 0.050288153
+Time for iterTrsm         = 7  timeTrsm         = 0.0021724943
+Time for iterPotrf        = 3  timePotrf        = 2.1520536e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013396004
+Time for iterSygvd        = 120  timeSygvd        = 0.0002091378
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016424013
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039648358
+Time for iterOther        = 14  timeOther        = 0.0004179813
+Time for PPCG in PWDFT is 0.064384462
+
+
+Time for the eigensolver is 0.064633813 [s]
+
+Time for ham.EigVal() in PWDFT is 5.6996942e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.5106052e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064254934 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5410129e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083997194 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058587128 [s]
+
+Time for computing total potential in PWDFT is 2.1960121e-05 [s]
+
+Time for computing energy in PWDFT is 2.3270492e-05 [s]
+
+band#    = 0    eigval   = -1.69876631e-01 resval   = +5.86507630e-08 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44472645e-02 resval   = +5.92648321e-08 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44472032e-02 resval   = +6.44816872e-08 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471528e-02 resval   = +4.82796595e-08 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471131e-02 resval   = +6.80707762e-08 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44470032e-02 resval   = +8.01910680e-08 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44469233e-02 resval   = +6.56838661e-08 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322341e-01 resval   = +5.71533180e-08 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322416e-01 resval   = +5.02233067e-08 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322470e-01 resval   = +4.30265802e-08 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322487e-01 resval   = +4.88208241e-08 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322524e-01 resval   = +6.16693821e-08 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322567e-01 resval   = +6.48254109e-08 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450769e-01 resval   = +6.24756883e-08 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450918e-01 resval   = +6.07760230e-08 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450922e-01 resval   = +6.61471251e-08 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285446e-01 resval   = +6.07674726e-08 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285476e-01 resval   = +4.89408639e-08 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285526e-01 resval   = +6.69259957e-08 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287079e-01 resval   = +6.48651854e-08 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287098e-01 resval   = +6.05129144e-08 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287154e-01 resval   = +5.79194389e-08 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270302e-01 resval   = +6.64604475e-08 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270305e-01 resval   = +5.62113012e-08 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270361e-01 resval   = +6.85652354e-08 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971517e-01 resval   = +5.96491310e-08 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553536e-01 resval   = +1.97135617e-07 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140908e-01 resval   = +1.69278087e-07 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140910e-01 resval   = +1.46540931e-07 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090644e-01 resval   = +8.80955350e-05 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090671e-01 resval   = +6.78894322e-05 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090716e-01 resval   = +7.32882059e-05 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090772e-01 resval   = +1.29206712e-04 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090778e-01 resval   = +5.24848358e-05 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090867e-01 resval   = +1.04267609e-04 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77383764e-01 resval   = +1.55399165e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77490265e-01 resval   = +2.09057366e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78269335e-01 resval   = +5.37823484e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330376e-01 resval   = +2.04669773e-06 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330461e-01 resval   = +2.96497236e-06 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379120e+01 [au]  
+Efree             = -3.13379120e+01 [au]  
+EfreeHarris       = -3.13379115e+01 [au]  
+Ekin              = +3.15345625e+00 [au]  
+Ehart             = -1.90558171e+02 [au]  
+EVxc              = -1.27300700e+01 [au]  
+Exc               = -9.75931411e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913683e+01 [au]  
+Fermi             = +2.83868182e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261246e+00 [eV]  
+LUMO              = +7.92628042e+00 [eV]  
+norm(out-in)/norm(in) = +6.49449957e-07 
+Efree diff per atom   = +7.08226660e-08 
+Time for computing potential mixing in PWDFT is 0.0018934337 [s]
+
+Total wall clock time for this SCF iteration = 0.074590452 [s]
+
+*********************************************************************
+SCF iteration # 14
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044898596
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042936415
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057348711
+Time for iterOther        = 1  timeOther        = 0.0016710167
+Time for psi.AddMultSpinorFineR2C is 0.012162355 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044754241
+Time for iterFFTFine      = 40  timeFFTFine      = 0.004303426
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057004322
+Time for iterOther        = 1  timeOther        = 0.0015698336
+Time for psi.AddMultSpinorFineR2C is 0.012028515 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044752983
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042761294
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057183714
+Time for iterOther        = 1  timeOther        = 0.0015695039
+Time for psi.AddMultSpinorFineR2C is 0.012019904 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044806395
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042948117
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057007028
+Time for iterOther        = 1  timeOther        = 0.0015616361
+Time for psi.AddMultSpinorFineR2C is 0.012016125 [s]
+
+Time for Xtemp in PWDFT is 3.6620069e-05
+
+Time for resNorm in PWDFT is 3.6980025e-05
+
+Time for resMax and resMin in PWDFT is 3.4971163e-07
+
+
+After 3 PPCG iterations the min res norm is 1.0490763e-08. The max res norm is 0.0076887231
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037579807
+Time for iterGemmN        = 655  timeGemmN        = 0.00315321
+Time for iterBcast        = 7  timeBcast        = 3.3250079e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00023014983
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028277361
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016679009
+Time for iterSpinor       = 7  timeSpinor       = 0.050308242
+Time for iterTrsm         = 7  timeTrsm         = 0.0021771453
+Time for iterPotrf        = 3  timePotrf        = 2.1709129e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013281032
+Time for iterSygvd        = 120  timeSygvd        = 0.00020579388
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016386993
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039320346
+Time for iterOther        = 14  timeOther        = 0.00041707139
+Time for PPCG in PWDFT is 0.064420422
+
+
+Time for the eigensolver is 0.064667142 [s]
+
+Time for ham.EigVal() in PWDFT is 5.797483e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.3199245e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.006423173 [s]
+
+ 
+Time for computing total xc energy in XC is 1.6179867e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00084177172 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058120117 [s]
+
+Time for computing total potential in PWDFT is 2.1749642e-05 [s]
+
+Time for computing energy in PWDFT is 2.3389701e-05 [s]
+
+band#    = 0    eigval   = -1.69876669e-01 resval   = +1.09405973e-08 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44472055e-02 resval   = +1.04907632e-08 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44471893e-02 resval   = +1.36709215e-08 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471605e-02 resval   = +1.24294109e-08 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471476e-02 resval   = +1.33422526e-08 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44471144e-02 resval   = +1.36141537e-08 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44470882e-02 resval   = +1.19345042e-08 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322388e-01 resval   = +1.05927546e-08 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322397e-01 resval   = +1.43124620e-08 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322410e-01 resval   = +1.63345182e-08 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322429e-01 resval   = +1.36924051e-08 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322433e-01 resval   = +1.40967734e-08 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322448e-01 resval   = +1.21791780e-08 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450693e-01 resval   = +1.51473482e-08 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450848e-01 resval   = +1.61096573e-08 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450850e-01 resval   = +1.78910010e-08 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285436e-01 resval   = +1.61510343e-08 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285465e-01 resval   = +1.22971057e-08 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285490e-01 resval   = +1.47710210e-08 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287053e-01 resval   = +1.77831730e-08 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287089e-01 resval   = +1.26218344e-08 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287118e-01 resval   = +1.61169692e-08 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270293e-01 resval   = +2.06745919e-08 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270294e-01 resval   = +1.91942128e-08 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270355e-01 resval   = +2.08102332e-08 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971534e-01 resval   = +2.28173695e-08 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553491e-01 resval   = +3.72386399e-08 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140861e-01 resval   = +5.99658311e-08 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140863e-01 resval   = +5.82586294e-08 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090717e-01 resval   = +2.85079098e-05 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090721e-01 resval   = +2.31711183e-05 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090739e-01 resval   = +5.82896838e-05 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090766e-01 resval   = +4.51319976e-05 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090772e-01 resval   = +5.39438895e-05 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090791e-01 resval   = +4.15125843e-05 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77382024e-01 resval   = +6.77735849e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77479083e-01 resval   = +3.56343658e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78213082e-01 resval   = +7.68872308e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330336e-01 resval   = +7.86702848e-07 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330413e-01 resval   = +5.73188985e-07 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379139e+01 [au]  
+Efree             = -3.13379139e+01 [au]  
+EfreeHarris       = -3.13379136e+01 [au]  
+Ekin              = +3.15345465e+00 [au]  
+Ehart             = -1.90558170e+02 [au]  
+EVxc              = -1.27300702e+01 [au]  
+Exc               = -9.75931424e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913686e+01 [au]  
+Fermi             = +2.83868142e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261052e+00 [eV]  
+LUMO              = +7.92628013e+00 [eV]  
+norm(out-in)/norm(in) = +4.83094575e-07 
+Efree diff per atom   = +3.30845422e-08 
+Time for computing potential mixing in PWDFT is 0.0018822141 [s]
+
+Total wall clock time for this SCF iteration = 0.074606703 [s]
+
+*********************************************************************
+SCF iteration # 15
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044820411
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042744689
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058420319
+Time for iterOther        = 1  timeOther        = 0.0017009908
+Time for psi.AddMultSpinorFineR2C is 0.012279925 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.0004506493
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042739278
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058093211
+Time for iterOther        = 1  timeOther        = 0.0015855865
+Time for psi.AddMultSpinorFineR2C is 0.012126675 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045100041
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042550103
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058004921
+Time for iterOther        = 1  timeOther        = 0.0015957323
+Time for psi.AddMultSpinorFineR2C is 0.012113865 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044807838
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042708572
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005794974
+Time for iterOther        = 1  timeOther        = 0.0015880452
+Time for psi.AddMultSpinorFineR2C is 0.012118145 [s]
+
+Time for Xtemp in PWDFT is 3.6600046e-05
+
+Time for resNorm in PWDFT is 3.6830083e-05
+
+Time for resMax and resMin in PWDFT is 4.6007335e-07
+
+
+After 3 PPCG iterations the min res norm is 3.6742765e-09. The max res norm is 0.0051929704
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037543611
+Time for iterGemmN        = 655  timeGemmN        = 0.0031517004
+Time for iterBcast        = 7  timeBcast        = 3.0189753e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00023293728
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028251563
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016696053
+Time for iterSpinor       = 7  timeSpinor       = 0.050712064
+Time for iterTrsm         = 7  timeTrsm         = 0.002180994
+Time for iterPotrf        = 3  timePotrf        = 1.9899569e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013417006
+Time for iterSygvd        = 120  timeSygvd        = 0.00020639319
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016420009
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039115362
+Time for iterOther        = 14  timeOther        = 0.00041503971
+Time for PPCG in PWDFT is 0.064813233
+
+
+Time for the eigensolver is 0.065059403 [s]
+
+Time for ham.EigVal() in PWDFT is 4.8941001e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.759734e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064322129 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5459955e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00084318174 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058244122 [s]
+
+Time for computing total potential in PWDFT is 2.0870008e-05 [s]
+
+Time for computing energy in PWDFT is 2.3480039e-05 [s]
+
+band#    = 0    eigval   = -1.69876649e-01 resval   = +3.67427654e-09 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44471568e-02 resval   = +3.70115525e-09 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44471468e-02 resval   = +4.67314400e-09 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471376e-02 resval   = +4.81424449e-09 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471227e-02 resval   = +6.68165478e-09 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44471168e-02 resval   = +7.26129435e-09 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44471103e-02 resval   = +4.96673921e-09 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322407e-01 resval   = +6.46603790e-09 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322414e-01 resval   = +6.99456481e-09 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322419e-01 resval   = +6.49257147e-09 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322454e-01 resval   = +7.04279202e-09 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322458e-01 resval   = +6.01814134e-09 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322460e-01 resval   = +6.53970642e-09 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450701e-01 resval   = +7.34105204e-09 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450862e-01 resval   = +6.67245087e-09 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450863e-01 resval   = +6.91631117e-09 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285488e-01 resval   = +6.07125415e-09 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285493e-01 resval   = +6.28509934e-09 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285498e-01 resval   = +7.40914507e-09 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287108e-01 resval   = +7.05364355e-09 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287112e-01 resval   = +7.41297660e-09 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287114e-01 resval   = +5.67868182e-09 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270321e-01 resval   = +8.84920182e-09 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270322e-01 resval   = +1.02660537e-08 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270384e-01 resval   = +9.51738027e-09 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971565e-01 resval   = +9.89851881e-09 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553517e-01 resval   = +2.77482805e-08 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140876e-01 resval   = +2.40748595e-08 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140877e-01 resval   = +2.55397479e-08 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090752e-01 resval   = +1.57671896e-05 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090761e-01 resval   = +1.17722568e-05 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090768e-01 resval   = +1.88474281e-05 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090796e-01 resval   = +1.51495785e-05 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090810e-01 resval   = +2.29973463e-05 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090812e-01 resval   = +3.27791784e-05 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77380533e-01 resval   = +1.37688226e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77468949e-01 resval   = +1.92126382e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78158441e-01 resval   = +5.19297042e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330375e-01 resval   = +3.31407012e-07 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330397e-01 resval   = +2.60302810e-07 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379134e+01 [au]  
+Efree             = -3.13379134e+01 [au]  
+EfreeHarris       = -3.13379134e+01 [au]  
+Ekin              = +3.15345519e+00 [au]  
+Ehart             = -1.90558170e+02 [au]  
+EVxc              = -1.27300702e+01 [au]  
+Exc               = -9.75931428e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913686e+01 [au]  
+Fermi             = +2.83868175e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261086e+00 [eV]  
+LUMO              = +7.92628157e+00 [eV]  
+norm(out-in)/norm(in) = +9.87439603e-08 
+Efree diff per atom   = +1.01678270e-08 
+Time for computing potential mixing in PWDFT is 0.0018818141 [s]
+
+Total wall clock time for this SCF iteration = 0.075009723 [s]
+
+*********************************************************************
+SCF iteration # 16
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044862833
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042846324
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0058047315
+Time for iterOther        = 1  timeOther        = 0.0016611726
+Time for psi.AddMultSpinorFineR2C is 0.012215195 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045151124
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042519798
+Time for iterNonlocal     = 20  timeNonlocal     = 0.005779224
+Time for iterOther        = 1  timeOther        = 0.0015676194
+Time for psi.AddMultSpinorFineR2C is 0.012057374 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044829957
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042757913
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057607624
+Time for iterOther        = 1  timeOther        = 0.0015587411
+Time for psi.AddMultSpinorFineR2C is 0.012052345 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.0004479019
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042761313
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057675219
+Time for iterOther        = 1  timeOther        = 0.0015577399
+Time for psi.AddMultSpinorFineR2C is 0.012061014 [s]
+
+Time for Xtemp in PWDFT is 3.6430079e-05
+
+Time for resNorm in PWDFT is 3.6810525e-05
+
+Time for resMax and resMin in PWDFT is 3.3015385e-07
+
+
+After 3 PPCG iterations the min res norm is 1.3451108e-09. The max res norm is 0.0074407873
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037441258
+Time for iterGemmN        = 655  timeGemmN        = 0.0031524976
+Time for iterBcast        = 7  timeBcast        = 2.9079616e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022069085
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028084856
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016717054
+Time for iterSpinor       = 7  timeSpinor       = 0.050458763
+Time for iterTrsm         = 7  timeTrsm         = 0.0021856735
+Time for iterPotrf        = 3  timePotrf        = 2.0370353e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013342034
+Time for iterSygvd        = 120  timeSygvd        = 0.00021863636
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016267039
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00039976323
+Time for iterOther        = 14  timeOther        = 0.00041505089
+Time for PPCG in PWDFT is 0.064548122
+
+
+Time for the eigensolver is 0.064784373 [s]
+
+Time for ham.EigVal() in PWDFT is 5.2014366e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.930166e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.006430163 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5330035e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083134184 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058455067 [s]
+
+Time for computing total potential in PWDFT is 2.1559652e-05 [s]
+
+Time for computing energy in PWDFT is 2.2850465e-05 [s]
+
+band#    = 0    eigval   = -1.69876648e-01 resval   = +1.68386829e-09 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44471334e-02 resval   = +2.35219741e-09 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44471323e-02 resval   = +1.34511084e-09 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471317e-02 resval   = +1.89368059e-09 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471298e-02 resval   = +2.07647525e-09 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44471283e-02 resval   = +1.94417351e-09 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44471273e-02 resval   = +2.76353978e-09 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322417e-01 resval   = +1.62123797e-09 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322417e-01 resval   = +1.99197731e-09 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322419e-01 resval   = +2.11627749e-09 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322452e-01 resval   = +1.54466057e-09 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322453e-01 resval   = +1.86469499e-09 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322454e-01 resval   = +1.99366311e-09 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450700e-01 resval   = +2.27215746e-09 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450861e-01 resval   = +2.08092433e-09 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450861e-01 resval   = +2.48362013e-09 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285492e-01 resval   = +1.88478632e-09 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285494e-01 resval   = +1.79552934e-09 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285496e-01 resval   = +2.11991889e-09 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287110e-01 resval   = +2.38894415e-09 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287111e-01 resval   = +2.17760639e-09 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287112e-01 resval   = +1.84024400e-09 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270325e-01 resval   = +1.98058770e-09 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270326e-01 resval   = +2.48152961e-09 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270387e-01 resval   = +2.06149104e-09 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971572e-01 resval   = +1.91587488e-09 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553512e-01 resval   = +5.43862291e-09 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140874e-01 resval   = +4.92126695e-09 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140875e-01 resval   = +4.31430257e-09 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090771e-01 resval   = +7.17261800e-06 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090772e-01 resval   = +9.82582291e-06 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090774e-01 resval   = +7.11384185e-06 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090807e-01 resval   = +8.00319683e-06 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090808e-01 resval   = +1.95902335e-05 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090808e-01 resval   = +9.16671482e-06 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77379184e-01 resval   = +6.11049421e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77459722e-01 resval   = +3.24122302e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78105614e-01 resval   = +7.44078726e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330371e-01 resval   = +9.00190487e-08 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330394e-01 resval   = +9.59513983e-08 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379134e+01 [au]  
+Efree             = -3.13379134e+01 [au]  
+EfreeHarris       = -3.13379134e+01 [au]  
+Ekin              = +3.15345521e+00 [au]  
+Ehart             = -1.90558170e+02 [au]  
+EVxc              = -1.27300702e+01 [au]  
+Exc               = -9.75931428e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913686e+01 [au]  
+Fermi             = +2.83868176e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261082e+00 [eV]  
+LUMO              = +7.92628166e+00 [eV]  
+norm(out-in)/norm(in) = +2.86457406e-08 
+Efree diff per atom   = +1.53063917e-09 
+Time for computing potential mixing in PWDFT is 0.0018965136 [s]
+
+Total wall clock time for this SCF iteration = 0.074738453 [s]
+
+*********************************************************************
+SCF iteration # 17
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044961041
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042856773
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057595214
+Time for iterOther        = 1  timeOther        = 0.0016766456
+Time for psi.AddMultSpinorFineR2C is 0.012185425 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044700271
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042902865
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057305726
+Time for iterOther        = 1  timeOther        = 0.0015768227
+Time for psi.AddMultSpinorFineR2C is 0.012051955 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045590056
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042554489
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057442836
+Time for iterOther        = 1  timeOther        = 0.0015852917
+Time for psi.AddMultSpinorFineR2C is 0.012057245 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044772308
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042584585
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057386807
+Time for iterOther        = 1  timeOther        = 0.0015862123
+Time for psi.AddMultSpinorFineR2C is 0.012039455 [s]
+
+Time for Xtemp in PWDFT is 3.6590267e-05
+
+Time for resNorm in PWDFT is 3.6820304e-05
+
+Time for resMax and resMin in PWDFT is 3.7997961e-07
+
+
+After 3 PPCG iterations the min res norm is 3.3648133e-10. The max res norm is 0.0049605572
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037507503
+Time for iterGemmN        = 655  timeGemmN        = 0.0031659426
+Time for iterBcast        = 7  timeBcast        = 2.9101036e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00022396073
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.0028165556
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016718032
+Time for iterSpinor       = 7  timeSpinor       = 0.050404613
+Time for iterTrsm         = 7  timeTrsm         = 0.0021751937
+Time for iterPotrf        = 3  timePotrf        = 2.190005e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.0001346604
+Time for iterSygvd        = 120  timeSygvd        = 0.00020842534
+Time for iterMpirank0     = 5  timeMpirank0     = 0.00016570929
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00040117931
+Time for iterOther        = 14  timeOther        = 0.00041389046
+Time for PPCG in PWDFT is 0.064504742
+
+
+Time for the eigensolver is 0.064742472 [s]
+
+Time for ham.EigVal() in PWDFT is 4.8987567e-07 [s]
+
+Time for computing occupation rate in PWDFT is 1.9096769e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064183036 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5500002e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.00083519192 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058612134 [s]
+
+Time for computing total potential in PWDFT is 2.1650456e-05 [s]
+
+Time for computing energy in PWDFT is 2.3359898e-05 [s]
+
+band#    = 0    eigval   = -1.69876632e-01 resval   = +6.14933033e-10 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44471176e-02 resval   = +4.66398382e-10 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44471171e-02 resval   = +4.79741823e-10 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471161e-02 resval   = +3.88087953e-10 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471129e-02 resval   = +5.78940846e-10 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44471122e-02 resval   = +4.57425700e-10 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44471109e-02 resval   = +3.68729465e-10 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322433e-01 resval   = +3.71762404e-10 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322433e-01 resval   = +3.86089641e-10 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322434e-01 resval   = +3.52609321e-10 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322468e-01 resval   = +3.57116756e-10 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322469e-01 resval   = +3.36481327e-10 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322469e-01 resval   = +4.07177314e-10 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450716e-01 resval   = +3.77285931e-10 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450877e-01 resval   = +3.95023339e-10 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450877e-01 resval   = +4.06796392e-10 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285512e-01 resval   = +4.94916812e-10 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285512e-01 resval   = +4.62147279e-10 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285513e-01 resval   = +5.56972261e-10 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287128e-01 resval   = +5.00799437e-10 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287128e-01 resval   = +5.55550926e-10 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287129e-01 resval   = +5.49461748e-10 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270343e-01 resval   = +4.46991752e-10 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270343e-01 resval   = +6.78130771e-10 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270404e-01 resval   = +5.41843188e-10 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971589e-01 resval   = +5.57262778e-10 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553532e-01 resval   = +1.65837316e-09 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140888e-01 resval   = +1.92600801e-09 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140889e-01 resval   = +1.19267136e-09 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090790e-01 resval   = +4.35783355e-06 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090791e-01 resval   = +4.63315693e-06 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090791e-01 resval   = +4.66130070e-06 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090824e-01 resval   = +7.87000518e-06 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090825e-01 resval   = +5.69630225e-06 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090826e-01 resval   = +3.85969129e-06 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77378012e-01 resval   = +1.22034527e-03 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77451345e-01 resval   = +1.75899136e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78054817e-01 resval   = +4.96055725e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330388e-01 resval   = +4.89081613e-08 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330412e-01 resval   = +9.82180035e-08 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379129e+01 [au]  
+Efree             = -3.13379129e+01 [au]  
+EfreeHarris       = -3.13379129e+01 [au]  
+Ekin              = +3.15345571e+00 [au]  
+Ehart             = -1.90558170e+02 [au]  
+EVxc              = -1.27300702e+01 [au]  
+Exc               = -9.75931428e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913686e+01 [au]  
+Fermi             = +2.83868194e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261124e+00 [eV]  
+LUMO              = +7.92628221e+00 [eV]  
+norm(out-in)/norm(in) = +1.04096623e-08 
+Efree diff per atom   = +5.87403903e-10 
+Time for computing potential mixing in PWDFT is 0.0019049337 [s]
+
+Total wall clock time for this SCF iteration = 0.074697363 [s]
+
+*********************************************************************
+SCF iteration # 18
+*********************************************************************
+
+The current tolerance used by the eigensolver is 1e-12
+The target number of converged eigenvectors is 40
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00045186095
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042677894
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057602236
+Time for iterOther        = 1  timeOther        = 0.0016829912
+Time for psi.AddMultSpinorFineR2C is 0.012176005 [s]
+
+Minimum tolerance is 1e-09
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044771936
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042659501
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057446412
+Time for iterOther        = 1  timeOther        = 0.0015853541
+Time for psi.AddMultSpinorFineR2C is 0.012050865 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044763042
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042989166
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057137315
+Time for iterOther        = 1  timeOther        = 0.0015753661
+Time for psi.AddMultSpinorFineR2C is 0.012048315 [s]
+
+Time for iterFFTCoarse    = 40  timeFFTCoarse    = 0.00044804206
+Time for iterFFTFine      = 40  timeFFTFine      = 0.0042956113
+Time for iterNonlocal     = 20  timeNonlocal     = 0.0057379324
+Time for iterOther        = 1  timeOther        = 0.0015841993
+Time for psi.AddMultSpinorFineR2C is 0.012076805 [s]
+
+Time for Xtemp in PWDFT is 3.6430079e-05
+
+Time for resNorm in PWDFT is 3.6859885e-05
+
+Time for resMax and resMin in PWDFT is 2.9988587e-07
+
+
+After 3 PPCG iterations the min res norm is 9.302136e-11. The max res norm is 0.0071212628
+
+Time for iterGemmT        = 1213  timeGemmT        = 0.0037448248
+Time for iterGemmN        = 655  timeGemmN        = 0.0031635612
+Time for iterBcast        = 7  timeBcast        = 3.0521769e-05
+Time for iterAllreduce    = 19  timeAllreduce    = 0.00023107138
+Time for iterAlltoallv    = 13  timeAlltoallv    = 0.002834796
+Time for iterAlltoallvMap = 1  timeAlltoallvMap = 0.00016644038
+Time for iterSpinor       = 7  timeSpinor       = 0.050420084
+Time for iterTrsm         = 7  timeTrsm         = 0.0021792846
+Time for iterPotrf        = 3  timePotrf        = 2.1959189e-05
+Time for iterSyevd        = 1  timeSyevd        = 0.00013761036
+Time for iterSygvd        = 120  timeSygvd        = 0.00020838995
+Time for iterMpirank0     = 5  timeMpirank0     = 0.0001684702
+Time for iterSweepT       = 0  timeSweepT       = 0
+Time for iterCopy         = 1207  timeCopy         = 0.00040370598
+Time for iterOther        = 14  timeOther        = 0.00042231102
+Time for PPCG in PWDFT is 0.064550072
+
+
+Time for the eigensolver is 0.064792713 [s]
+
+Time for ham.EigVal() in PWDFT is 5.0012022e-07 [s]
+
+Time for computing occupation rate in PWDFT is 2.2198074e-06 [s]
+
+Raw data, sum of density          = 31.999979
+Expected sum of density           = 32
+Raw data, sum of adjusted density = 32
+Time for computing density in PWDFT is 0.0064293533 [s]
+
+ 
+Time for computing total xc energy in XC is 1.5660189e-05 [s]
+
+Time for computing XC potential in PWDFT is 0.0008374718 [s]
+
+Time for computing Hartree potential in PWDFT is 0.00058161095 [s]
+
+Time for computing total potential in PWDFT is 2.1860003e-05 [s]
+
+Time for computing energy in PWDFT is 2.9580202e-05 [s]
+
+band#    = 0    eigval   = -1.69876629e-01 resval   = +9.30213601e-11 occrate  = +1.00000000e+00 
+band#    = 1    eigval   = -1.44471134e-02 resval   = +1.35239538e-10 occrate  = +1.00000000e+00 
+band#    = 2    eigval   = -1.44471134e-02 resval   = +1.36317470e-10 occrate  = +1.00000000e+00 
+band#    = 3    eigval   = -1.44471132e-02 resval   = +1.49715933e-10 occrate  = +1.00000000e+00 
+band#    = 4    eigval   = -1.44471099e-02 resval   = +1.56345077e-10 occrate  = +1.00000000e+00 
+band#    = 5    eigval   = -1.44471096e-02 resval   = +1.51165882e-10 occrate  = +1.00000000e+00 
+band#    = 6    eigval   = -1.44471095e-02 resval   = +1.44504482e-10 occrate  = +1.00000000e+00 
+band#    = 7    eigval   = +1.67322436e-01 resval   = +1.82655997e-10 occrate  = +1.00000000e+00 
+band#    = 8    eigval   = +1.67322436e-01 resval   = +1.78268297e-10 occrate  = +1.00000000e+00 
+band#    = 9    eigval   = +1.67322436e-01 resval   = +1.71354283e-10 occrate  = +1.00000000e+00 
+band#    = 10   eigval   = +1.67322472e-01 resval   = +1.55543075e-10 occrate  = +1.00000000e+00 
+band#    = 11   eigval   = +1.67322472e-01 resval   = +1.63537078e-10 occrate  = +1.00000000e+00 
+band#    = 12   eigval   = +1.67322472e-01 resval   = +1.62445388e-10 occrate  = +1.00000000e+00 
+band#    = 13   eigval   = +2.76450719e-01 resval   = +2.12374272e-10 occrate  = +1.00000000e+00 
+band#    = 14   eigval   = +2.76450880e-01 resval   = +2.54551367e-10 occrate  = +1.00000000e+00 
+band#    = 15   eigval   = +2.76450880e-01 resval   = +2.41670412e-10 occrate  = +1.00000000e+00 
+band#    = 16   eigval   = +2.91285515e-01 resval   = +2.14417610e-10 occrate  = +0.00000000e+00 
+band#    = 17   eigval   = +2.91285516e-01 resval   = +1.99832972e-10 occrate  = +0.00000000e+00 
+band#    = 18   eigval   = +2.91285516e-01 resval   = +2.28633242e-10 occrate  = +0.00000000e+00 
+band#    = 19   eigval   = +2.91287131e-01 resval   = +2.05191088e-10 occrate  = +0.00000000e+00 
+band#    = 20   eigval   = +2.91287131e-01 resval   = +1.71476613e-10 occrate  = +0.00000000e+00 
+band#    = 21   eigval   = +2.91287131e-01 resval   = +1.85664613e-10 occrate  = +0.00000000e+00 
+band#    = 22   eigval   = +3.65270345e-01 resval   = +1.78322040e-10 occrate  = +0.00000000e+00 
+band#    = 23   eigval   = +3.65270345e-01 resval   = +2.14983576e-10 occrate  = +0.00000000e+00 
+band#    = 24   eigval   = +3.65270406e-01 resval   = +2.17308334e-10 occrate  = +0.00000000e+00 
+band#    = 25   eigval   = +3.96971592e-01 resval   = +2.33746358e-10 occrate  = +0.00000000e+00 
+band#    = 26   eigval   = +5.51553536e-01 resval   = +5.58072322e-10 occrate  = +0.00000000e+00 
+band#    = 27   eigval   = +5.58140891e-01 resval   = +5.80066613e-10 occrate  = +0.00000000e+00 
+band#    = 28   eigval   = +5.58140891e-01 resval   = +4.23411650e-10 occrate  = +0.00000000e+00 
+band#    = 29   eigval   = +6.44090793e-01 resval   = +1.21700103e-06 occrate  = +0.00000000e+00 
+band#    = 30   eigval   = +6.44090793e-01 resval   = +2.27669679e-06 occrate  = +0.00000000e+00 
+band#    = 31   eigval   = +6.44090793e-01 resval   = +2.54205751e-06 occrate  = +0.00000000e+00 
+band#    = 32   eigval   = +6.44090827e-01 resval   = +2.03389102e-06 occrate  = +0.00000000e+00 
+band#    = 33   eigval   = +6.44090828e-01 resval   = +5.32381794e-06 occrate  = +0.00000000e+00 
+band#    = 34   eigval   = +6.44090828e-01 resval   = +1.99842035e-06 occrate  = +0.00000000e+00 
+band#    = 35   eigval   = +6.77376955e-01 resval   = +5.50375341e-04 occrate  = +0.00000000e+00 
+band#    = 36   eigval   = +6.77443719e-01 resval   = +2.94216483e-03 occrate  = +0.00000000e+00 
+band#    = 37   eigval   = +6.78006252e-01 resval   = +7.12126282e-03 occrate  = +0.00000000e+00 
+band#    = 38   eigval   = +6.79330392e-01 resval   = +3.01679876e-08 occrate  = +0.00000000e+00 
+band#    = 39   eigval   = +6.79330415e-01 resval   = +9.79155858e-08 occrate  = +0.00000000e+00 
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+Etot              = -3.13379128e+01 [au]  
+Efree             = -3.13379128e+01 [au]  
+EfreeHarris       = -3.13379128e+01 [au]  
+Ekin              = +3.15345581e+00 [au]  
+Ehart             = -1.90558170e+02 [au]  
+EVxc              = -1.27300702e+01 [au]  
+Exc               = -9.75931428e+00 [au]  
+EVdw              = +0.00000000e+00 [au]  
+Eself             = +2.28020295e+02 [au]  
+EIonSR            = +6.95334691e-310[au]  
+Eext              = +0.00000000e+00 [au]  
+Ecor              = -3.44913686e+01 [au]  
+Fermi             = +2.83868198e-01 [au]  
+Total charge      = +3.20000000e+01 [au]  
+HOMO              = +7.52261133e+00 [eV]  
+LUMO              = +7.92628231e+00 [eV]  
+norm(out-in)/norm(in) = +1.96762928e-09 
+Efree diff per atom   = +2.76827450e-11 
+SCF is converged in 18 steps !
+Time for computing potential mixing in PWDFT is 0.0019027735 [s]
+
+Total wall clock time for this SCF iteration = 0.074764743 [s]
+Time for computing the local potential contribution of the force is 0.0018106638 [s]
+
+Time for computing the nonlocal potential contribution of the force is 0.029708121 [s]
+
+Total time for FFT in the computation of the force is 0.021077816 [s]
+
+
+*********************************************************************
+Energy
+*********************************************************************
+
+NOTE:  Ecor  = Exc - EVxc - Ehart - Eself + EIonSR + EVdw + Eext
+       Etot  = Ekin + Ecor
+       Efree = Etot    + Entropy
+
+! Etot            = -3.13379128e+01 [au]  
+! Efree           = -3.13379128e+01 [au]  
+! EfreeHarris     = -3.13379128e+01 [au]  
+! EVdw            = +0.00000000e+00 [au]  
+Eext              = +0.00000000e+00 [au]  
+! Fermi           = +2.83868198e-01 [au]  
+! HOMO            = +7.52261133e+00 [ev]  
+! LUMO            = +7.92628231e+00 [eV]  
+
+*********************************************************************
+Atomic Force
+*********************************************************************
+
+atom    0    force   +2.51814225e-08 +2.47069096e-08 +2.29087106e-08 
+atom    1    force   +2.14741685e-08 +2.11776552e-08 +2.10749909e-08 
+atom    2    force   +2.29141352e-08 +2.43670448e-08 +2.39957586e-08 
+atom    3    force   +2.13864476e-08 +2.07223580e-08 +2.31324195e-08 
+atom    4    force   -2.32676973e-08 -2.49980991e-08 -2.59709112e-08 
+atom    5    force   -2.36541959e-08 -2.45347466e-08 -2.20205213e-08 
+atom    6    force   -2.24424213e-08 -1.94348913e-08 -2.39580284e-08 
+atom    7    force   -2.18901272e-08 -2.20111710e-08 -1.89466486e-08 
+
+force for centroid  : -2.98267644e-10 -4.94045552e-12 +2.15770085e-10 
+Max force magnitude : +4.29042996e-08 
+
+
+Output the structure information
+! Total time for the SCF iteration = 1.4257027 [s]
+isechexact1
+Time for AlltoallForward         = 0.00032433076 [s]
+Time for Coulomb interaction       = 3.2319687e-05  [s]
+Time for Khatri-Rao product        = 0.00040043052  [s]
+Time for AlltoallBackward         = 0.012698596 [s]
+Time for FFTRtoC                   = 0.0048355204  [s]
+Time for AlltoallForward         = 0.01931428 [s]
+Time for CHI0                      = 1.3636104  [s]
+Time for epsilon                    = 0.0072283545  [s]
+Time for inveps                    = 10.393321  [s]
+Time for W                    = 0.0068381443  [s]
+Time for Khatri-Rao product in computing Esx_x        = 0.0009162901  [s]
+Time for FFT  in computing Esx_x      = 0.0074732746  [s]
+Time for Alltoall  in computing Esx_x      = 0.019135758  [s]
+Time for computing Esx_x      = 1.6677992  [s]
+Time for V_CHg_local      = 0.025809433  [s]
+Time for V_CHr      = 7.5100455e-05  [s]
+Time for computing Ech      = 0.028748619  [s]
+
+*********************************************************************
+GW Result
+*********************************************************************
+
+band#    = 0    eigval = -4.62257837e+00 Ex   =  -1.87402734e+01 Esx_x   = +1.04850761e+01 Ech  =  -7.68186863e+00 Vxc =   -1.04543976e+01 Sigma = -1.59370660e+01 Eqp =   -1.01052468e+01 
+band#    = 1    eigval = -3.93125967e-01 Ex   =  -1.59461673e+01 Esx_x   = +7.98444562e+00 Ech  =  -7.77240048e+00 Vxc =   -1.08483794e+01 Sigma = -1.57341222e+01 Eqp =   -5.27886876e+00 
+band#    = 2    eigval = -3.93125964e-01 Ex   =  -1.59461673e+01 Esx_x   = +8.00150659e+00 Ech  =  -7.78631472e+00 Vxc =   -1.08483794e+01 Sigma = -1.57309754e+01 Eqp =   -5.27572202e+00 
+band#    = 3    eigval = -3.93125959e-01 Ex   =  -1.59461673e+01 Esx_x   = +8.05349373e+00 Ech  =  -7.82803804e+00 Vxc =   -1.08483794e+01 Sigma = -1.57207116e+01 Eqp =   -5.26545821e+00 
+band#    = 4    eigval = -3.93125871e-01 Ex   =  -1.59461631e+01 Esx_x   = +8.01752436e+00 Ech  =  -7.79701519e+00 Vxc =   -1.08483776e+01 Sigma = -1.57256539e+01 Eqp =   -5.27040217e+00 
+band#    = 5    eigval = -3.93125864e-01 Ex   =  -1.59461631e+01 Esx_x   = +8.05467801e+00 Ech  =  -7.82027198e+00 Vxc =   -1.08483776e+01 Sigma = -1.57117571e+01 Eqp =   -5.25650532e+00 
+band#    = 6    eigval = -3.93125860e-01 Ex   =  -1.59461631e+01 Esx_x   = +8.06856826e+00 Ech  =  -7.83858362e+00 Vxc =   -1.08483776e+01 Sigma = -1.57161784e+01 Eqp =   -5.26092669e+00 
+band#    = 7    eigval = +4.55307524e+00 Ex   =  -1.30708244e+01 Esx_x   = +5.65935413e+00 Ech  =  -7.69176314e+00 Vxc =   -1.05919363e+01 Sigma = -1.51032334e+01 Eqp =   +4.17780767e-02 
+band#    = 8    eigval = +4.55307524e+00 Ex   =  -1.30708244e+01 Esx_x   = +5.63980445e+00 Ech  =  -7.68266288e+00 Vxc =   -1.05919363e+01 Sigma = -1.51136829e+01 Eqp =   +3.13286544e-02 
+band#    = 9    eigval = +4.55307524e+00 Ex   =  -1.30708244e+01 Esx_x   = +5.68719692e+00 Ech  =  -7.72266827e+00 Vxc =   -1.05919363e+01 Sigma = -1.51062958e+01 Eqp =   +3.87157492e-02 
+band#    = 10   eigval = +4.55307621e+00 Ex   =  -1.30708237e+01 Esx_x   = +5.61327695e+00 Ech  =  -7.66333301e+00 Vxc =   -1.05919364e+01 Sigma = -1.51208797e+01 Eqp =   +2.41329009e-02 
+band#    = 11   eigval = +4.55307621e+00 Ex   =  -1.30708237e+01 Esx_x   = +5.68449361e+00 Ech  =  -7.71427927e+00 Vxc =   -1.05919364e+01 Sigma = -1.51006093e+01 Eqp =   +4.44033034e-02 
+band#    = 12   eigval = +4.55307621e+00 Ex   =  -1.30708237e+01 Esx_x   = +5.60871228e+00 Ech  =  -7.67164494e+00 Vxc =   -1.05919364e+01 Sigma = -1.51337563e+01 Eqp =   +1.12563067e-02 
+band#    = 13   eigval = +7.52260696e+00 Ex   =  -1.33302659e+01 Esx_x   = +5.35267602e+00 Ech  =  -7.88912019e+00 Vxc =   -1.13683698e+01 Sigma = -1.58667100e+01 Eqp =   +3.02426671e+00 
+band#    = 14   eigval = +7.52261134e+00 Ex   =  -1.33302648e+01 Esx_x   = +5.27672595e+00 Ech  =  -7.81871066e+00 Vxc =   -1.13683703e+01 Sigma = -1.58722495e+01 Eqp =   +3.01873214e+00 
+band#    = 15   eigval = +7.52261134e+00 Ex   =  -1.33302648e+01 Esx_x   = +5.32740549e+00 Ech  =  -7.86574498e+00 Vxc =   -1.13683703e+01 Sigma = -1.58686043e+01 Eqp =   +3.02237735e+00 
+band#    = 16   eigval = +7.92628232e+00 Ex   =  -4.78957414e+00 Esx_x   = +3.20507511e+00 Ech  =  -7.24431617e+00 Vxc =   -8.96407747e+00 Sigma = -8.82881520e+00 Eqp =   +8.06154460e+00 
+band#    = 17   eigval = +7.92628233e+00 Ex   =  -4.78957414e+00 Esx_x   = +3.20777456e+00 Ech  =  -7.24868654e+00 Vxc =   -8.96407747e+00 Sigma = -8.83048611e+00 Eqp =   +8.05987368e+00 
+band#    = 18   eigval = +7.92628233e+00 Ex   =  -4.78957414e+00 Esx_x   = +3.20991642e+00 Ech  =  -7.24634950e+00 Vxc =   -8.96407747e+00 Sigma = -8.82600721e+00 Eqp =   +8.06435259e+00 
+band#    = 19   eigval = +7.92632629e+00 Ex   =  -4.78957236e+00 Esx_x   = +3.20439859e+00 Ech  =  -7.23905146e+00 Vxc =   -8.96407344e+00 Sigma = -8.82422523e+00 Eqp =   +8.06617450e+00 
+band#    = 20   eigval = +7.92632630e+00 Ex   =  -4.78957236e+00 Esx_x   = +3.21362992e+00 Ech  =  -7.24162351e+00 Vxc =   -8.96407344e+00 Sigma = -8.81756595e+00 Eqp =   +8.07283378e+00 
+band#    = 21   eigval = +7.92632630e+00 Ex   =  -4.78957236e+00 Esx_x   = +3.20699214e+00 Ech  =  -7.24096699e+00 Vxc =   -8.96407344e+00 Sigma = -8.82354721e+00 Eqp =   +8.06685253e+00 
+band#    = 22   eigval = +9.93951202e+00 Ex   =  -5.99158741e+00 Esx_x   = +4.06531353e+00 Ech  =  -7.65645531e+00 Vxc =   -9.99607623e+00 Sigma = -9.58272919e+00 Eqp =   +1.03528591e+01 
+band#    = 23   eigval = +9.93951202e+00 Ex   =  -5.99158741e+00 Esx_x   = +4.06442292e+00 Ech  =  -7.66023417e+00 Vxc =   -9.99607623e+00 Sigma = -9.58739866e+00 Eqp =   +1.03481896e+01 
+band#    = 24   eigval = +9.93951368e+00 Ex   =  -5.99158435e+00 Esx_x   = +4.06481066e+00 Ech  =  -7.65347427e+00 Vxc =   -9.99607457e+00 Sigma = -9.58024796e+00 Eqp =   +1.03553403e+01 
+band#    = 25   eigval = +1.08021468e+01 Ex   =  -5.27732625e+00 Esx_x   = +2.78912888e+00 Ech  =  -8.01840911e+00 Vxc =   -1.08497660e+01 Sigma = -1.05066065e+01 Eqp =   +1.11453064e+01 
+band#    = 26   eigval = +1.50085356e+01 Ex   =  -1.96118447e+00 Esx_x   = +5.25415582e-01 Ech  =  -6.77536954e+00 Vxc =   -7.87525465e+00 Sigma = -8.21113843e+00 Eqp =   +1.46726519e+01 
+band#    = 27   eigval = +1.51877867e+01 Ex   =  -4.36802322e+00 Esx_x   = +2.58186701e+00 Ech  =  -7.54957346e+00 Vxc =   -1.00644204e+01 Sigma = -9.33572968e+00 Eqp =   +1.59164774e+01 
+band#    = 28   eigval = +1.51877867e+01 Ex   =  -4.36802322e+00 Esx_x   = +2.57976503e+00 Ech  =  -7.54976253e+00 Vxc =   -1.00644204e+01 Sigma = -9.33802072e+00 Eqp =   +1.59141863e+01 
+band#    = 29   eigval = +1.75266026e+01 Ex   =  -4.09566147e+00 Esx_x   = +2.11475008e+00 Ech  =  -7.91177703e+00 Vxc =   -1.04958461e+01 Sigma = -9.89268843e+00 Eqp =   +1.81297602e+01 
+band#    = 30   eigval = +1.75266026e+01 Ex   =  -4.09566106e+00 Esx_x   = +2.12205113e+00 Ech  =  -7.92560561e+00 Vxc =   -1.04958455e+01 Sigma = -9.89921555e+00 Eqp =   +1.81232326e+01 
+band#    = 31   eigval = +1.75266026e+01 Ex   =  -4.09566098e+00 Esx_x   = +2.12442801e+00 Ech  =  -7.92214572e+00 Vxc =   -1.04958457e+01 Sigma = -9.89337869e+00 Eqp =   +1.81290696e+01 
+band#    = 32   eigval = +1.75266035e+01 Ex   =  -4.09566064e+00 Esx_x   = +2.11622272e+00 Ech  =  -7.91491443e+00 Vxc =   -1.04958448e+01 Sigma = -9.89435235e+00 Eqp =   +1.81280960e+01 
+band#    = 33   eigval = +1.75266035e+01 Ex   =  -4.09566144e+00 Esx_x   = +2.12090196e+00 Ech  =  -7.93067261e+00 Vxc =   -1.04958452e+01 Sigma = -9.90543210e+00 Eqp =   +1.81170166e+01 
+band#    = 34   eigval = +1.75266035e+01 Ex   =  -4.09566010e+00 Esx_x   = +2.12358440e+00 Ech  =  -7.92517338e+00 Vxc =   -1.04958443e+01 Sigma = -9.89724907e+00 Eqp =   +1.81251987e+01 
+band#    = 35   eigval = +1.84323652e+01 Ex   =  -2.24429122e+00 Esx_x   = +1.00125588e+00 Ech  =  -7.02593128e+00 Vxc =   -8.34346141e+00 Sigma = -8.26896662e+00 Eqp =   +1.85068600e+01 
+band#    = 36   eigval = +1.84341819e+01 Ex   =  -2.32366647e+00 Esx_x   = +1.04295112e+00 Ech  =  -7.04220526e+00 Vxc =   -8.41627751e+00 Sigma = -8.32292061e+00 Eqp =   +1.85275388e+01 
+band#    = 37   eigval = +1.84494892e+01 Ex   =  -3.00545936e+00 Esx_x   = +1.37636983e+00 Ech  =  -7.20501053e+00 Vxc =   -9.04291772e+00 Sigma = -8.83410006e+00 Eqp =   +1.86583069e+01 
+band#    = 38   eigval = +1.84855209e+01 Ex   =  -4.69583576e+00 Esx_x   = +2.26291060e+00 Ech  =  -7.68125112e+00 Vxc =   -1.05979020e+01 Sigma = -1.01141763e+01 Eqp =   +1.89692466e+01 
+band#    = 39   eigval = +1.84855215e+01 Ex   =  -4.69583679e+00 Esx_x   = +2.23213454e+00 Ech  =  -7.64103798e+00 Vxc =   -1.05979030e+01 Sigma = -1.01047402e+01 Eqp =   +1.89786843e+01 
+
+the quasiparticle band gap is 5.0391672 eV 
+Total Time for Khatri-Rao product         = 0.0013167206  [s]
+Total Time for FFT         = 0.012383895  [s]
+Total Time for Gemm         = 0.00060078129  [s]
+Total Time for Lacpy         = 0.00095276255  [s]
+Total Time for inverse         = 10.393321  [s]
+Total Time for MPI         = 0.002964905  [s]
+Total Time for sort         = 2.5504269e-06  [s]
+
+Total time for GW                = 14.648341 [s]
+Time for Coulomb interaction       = 3.9100181e-05  [s]
+Time for Khatri-Rao product vc        = 0.00049327081  [s]
+Time for AlltoallBackward         = 0.00049327081 [s]
+Time for FFTRtoC                   = 0.0050379303  [s]
+Time for AlltoallForward         = 0.019100409 [s]
+Time for CHI0                      = 0.67271258  [s]
+Time for epsilon                    = 0.0074514751  [s]
+Time for inveps                    = 10.126645  [s]
+Time for W                    = 0.0069524241  [s]
+Time for BSE VV Khatri-Rao product        = 0.00020289002  [s]
+Time for AlltoallBackward         = 0.014139699 [s]
+Time for FFTRtoC                   = 0.0035197972  [s]
+Time for BSE CC Khatri-Rao product        = 0.00035710074  [s]
+Time for AlltoallBackward         = 0.015749252 [s]
+Time for FFTRtoC                   = 0.0068817139  [s]
+Time for AlltoallForward         = 0.024203189 [s]
+Time for Hccvv       = 1.0606568  [s]
+Time for Hccvv reshape Hcvcv       = 0.0054596113  [s]
+Time for BSE VC Khatri-Rao product        = 0.00028759055  [s]
+Time for AlltoallBackward         = 0.01484045 [s]
+Time for FFTRtoC                   = 0.005103481  [s]
+Time for AlltoallForward         = 0.017716607 [s]
+Time for   Hvc       = 0.057680478 [s]
+Time for  Complete the construction of the Hamiltonian = 12.106277  [s]
+Time for  Complete the diagonalization of the Hamiltonian = 0.047162957  [s]
+Time for Syevd = 0.046432635 [s]
+
+Output BSE excitation energy
+
+excitation# = 0      eigValS = 1.1522377eV
+excitation# = 1      eigValS = 1.1539941eV
+excitation# = 2      eigValS = 1.1570179eV
+excitation# = 3      eigValS = 1.1573229eV
+excitation# = 4      eigValS = 1.157715eV
+excitation# = 5      eigValS = 1.1616254eV
+excitation# = 6      eigValS = 1.2924497eV
+excitation# = 7      eigValS = 1.2967694eV
+excitation# = 8      eigValS = 1.2985299eV
+excitation# = 9      eigValS = 1.3024213eV
+excitation# = 10      eigValS = 1.3031336eV
+excitation# = 11      eigValS = 1.3074632eV
+excitation# = 12      eigValS = 1.4558965eV
+excitation# = 13      eigValS = 1.45737eV
+excitation# = 14      eigValS = 1.4598072eV
+excitation# = 15      eigValS = 1.4621607eV
+excitation# = 16      eigValS = 1.4644512eV
+excitation# = 17      eigValS = 1.4688985eV
+excitation# = 18      eigValS = 3.2916321eV
+excitation# = 19      eigValS = 3.3692926eV
+excitation# = 20      eigValS = 3.3735714eV
+excitation# = 21      eigValS = 3.3792697eV
+excitation# = 22      eigValS = 3.3833961eV
+excitation# = 23      eigValS = 3.38918eV
+excitation# = 24      eigValS = 3.6707507eV
+excitation# = 25      eigValS = 3.6725608eV
+excitation# = 26      eigValS = 3.6755067eV
+excitation# = 27      eigValS = 3.9529301eV
+excitation# = 28      eigValS = 3.9561806eV
+excitation# = 29      eigValS = 3.9603969eV
+excitation# = 30      eigValS = 4.1296304eV
+excitation# = 31      eigValS = 4.1304351eV
+excitation# = 32      eigValS = 4.1344904eV
+excitation# = 33      eigValS = 4.1367061eV
+excitation# = 34      eigValS = 4.1380973eV
+excitation# = 35      eigValS = 4.1394632eV
+excitation# = 36      eigValS = 4.1741971eV
+excitation# = 37      eigValS = 4.1806978eV
+excitation# = 38      eigValS = 4.1872808eV
+excitation# = 39      eigValS = 4.1923766eV
+excitation# = 40      eigValS = 4.2009319eV
+excitation# = 41      eigValS = 4.202877eV
+excitation# = 42      eigValS = 4.2263251eV
+excitation# = 43      eigValS = 4.2276311eV
+excitation# = 44      eigValS = 4.2288541eV
+excitation# = 45      eigValS = 4.2296532eV
+excitation# = 46      eigValS = 4.2333228eV
+excitation# = 47      eigValS = 4.2357179eV
+excitation# = 48      eigValS = 4.4015002eV
+excitation# = 49      eigValS = 4.4083205eV
+excitation# = 50      eigValS = 4.4175493eV
+excitation# = 51      eigValS = 4.4207482eV
+excitation# = 52      eigValS = 4.4227648eV
+excitation# = 53      eigValS = 4.4242592eV
+excitation# = 54      eigValS = 4.4261233eV
+excitation# = 55      eigValS = 4.4287725eV
+excitation# = 56      eigValS = 4.4311701eV
+excitation# = 57      eigValS = 4.5434506eV
+excitation# = 58      eigValS = 4.5481832eV
+excitation# = 59      eigValS = 4.5573489eV
+excitation# = 60      eigValS = 5.3425184eV
+excitation# = 61      eigValS = 5.3440491eV
+excitation# = 62      eigValS = 5.3580711eV
+excitation# = 63      eigValS = 5.3599178eV
+excitation# = 64      eigValS = 5.364629eV
+excitation# = 65      eigValS = 5.3705407eV
+excitation# = 66      eigValS = 6.4029479eV
+excitation# = 67      eigValS = 6.405318eV
+excitation# = 68      eigValS = 6.40671eV
+excitation# = 69      eigValS = 6.411404eV
+excitation# = 70      eigValS = 6.420407eV
+excitation# = 71      eigValS = 6.4257075eV
+excitation# = 72      eigValS = 6.436815eV
+excitation# = 73      eigValS = 6.4373303eV
+excitation# = 74      eigValS = 6.4396675eV
+excitation# = 75      eigValS = 6.4440523eV
+excitation# = 76      eigValS = 6.4571951eV
+excitation# = 77      eigValS = 6.4615663eV
+excitation# = 78      eigValS = 7.3536744eV
+excitation# = 79      eigValS = 7.3569799eV
+excitation# = 80      eigValS = 7.3573854eV
+excitation# = 81      eigValS = 7.3656481eV
+excitation# = 82      eigValS = 7.3738844eV
+excitation# = 83      eigValS = 7.3838165eV
+excitation# = 84      eigValS = 7.4349569eV
+excitation# = 85      eigValS = 7.4441641eV
+excitation# = 86      eigValS = 7.4525747eV
+excitation# = 87      eigValS = 7.4705233eV
+excitation# = 88      eigValS = 7.4782678eV
+excitation# = 89      eigValS = 7.4806365eV
+excitation# = 90      eigValS = 7.8337279eV
+excitation# = 91      eigValS = 7.8355477eV
+excitation# = 92      eigValS = 7.8396452eV
+excitation# = 93      eigValS = 9.1486958eV
+excitation# = 94      eigValS = 9.1510934eV
+excitation# = 95      eigValS = 9.1526765eV
+excitation# = 96      eigValS = 9.1685807eV
+excitation# = 97      eigValS = 9.1699084eV
+excitation# = 98      eigValS = 9.1739339eV
+excitation# = 99      eigValS = 9.3684819eV
+excitation# = 100      eigValS = 9.3867588eV
+excitation# = 101      eigValS = 9.3912087eV
+excitation# = 102      eigValS = 9.3922563eV
+excitation# = 103      eigValS = 9.3945104eV
+excitation# = 104      eigValS = 9.3979839eV
+excitation# = 105      eigValS = 9.3991234eV
+excitation# = 106      eigValS = 9.4003261eV
+excitation# = 107      eigValS = 9.4035348eV
+excitation# = 108      eigValS = 9.434083eV
+excitation# = 109      eigValS = 9.4401347eV
+excitation# = 110      eigValS = 9.4435239eV
+excitation# = 111      eigValS = 9.4455807eV
+excitation# = 112      eigValS = 9.4536028eV
+excitation# = 113      eigValS = 9.4551954eV
+excitation# = 114      eigValS = 9.4592486eV
+excitation# = 115      eigValS = 9.4599031eV
+excitation# = 116      eigValS = 9.4921654eV
+excitation# = 117      eigValS = 9.4941881eV
+excitation# = 118      eigValS = 9.4981747eV
+excitation# = 119      eigValS = 9.584325eV
+excitation# = 120      eigValS = 9.6899493eV
+excitation# = 121      eigValS = 9.6906376eV
+excitation# = 122      eigValS = 9.6936728eV
+excitation# = 123      eigValS = 9.6944895eV
+excitation# = 124      eigValS = 9.6958714eV
+excitation# = 125      eigValS = 9.7062861eV
+excitation# = 126      eigValS = 9.7077496eV
+excitation# = 127      eigValS = 9.7082511eV
+excitation# = 128      eigValS = 9.7174705eV
+excitation# = 129      eigValS = 10.474836eV
+excitation# = 130      eigValS = 10.500084eV
+excitation# = 131      eigValS = 10.518136eV
+excitation# = 132      eigValS = 10.55542eV
+excitation# = 133      eigValS = 10.563261eV
+excitation# = 134      eigValS = 10.576938eV
+excitation# = 135      eigValS = 10.800758eV
+excitation# = 136      eigValS = 10.803769eV
+excitation# = 137      eigValS = 10.806518eV
+excitation# = 138      eigValS = 10.813995eV
+excitation# = 139      eigValS = 10.821875eV
+excitation# = 140      eigValS = 10.834228eV
+excitation# = 141      eigValS = 11.103848eV
+excitation# = 142      eigValS = 11.107644eV
+excitation# = 143      eigValS = 11.109358eV
+excitation# = 144      eigValS = 11.109926eV
+excitation# = 145      eigValS = 11.116514eV
+excitation# = 146      eigValS = 11.120157eV
+excitation# = 147      eigValS = 11.310384eV
+excitation# = 148      eigValS = 11.315876eV
+excitation# = 149      eigValS = 11.317242eV
+excitation# = 150      eigValS = 11.318422eV
+excitation# = 151      eigValS = 11.319338eV
+excitation# = 152      eigValS = 11.320227eV
+excitation# = 153      eigValS = 11.573654eV
+excitation# = 154      eigValS = 11.597762eV
+excitation# = 155      eigValS = 11.626202eV
+excitation# = 156      eigValS = 11.660524eV
+excitation# = 157      eigValS = 11.686299eV
+excitation# = 158      eigValS = 11.689502eV
+excitation# = 159      eigValS = 11.692014eV
+excitation# = 160      eigValS = 11.700414eV
+excitation# = 161      eigValS = 11.716461eV
+excitation# = 162      eigValS = 11.739327eV
+excitation# = 163      eigValS = 11.757355eV
+excitation# = 164      eigValS = 11.787631eV
+excitation# = 165      eigValS = 11.799818eV
+excitation# = 166      eigValS = 11.800654eV
+excitation# = 167      eigValS = 11.804538eV
+excitation# = 168      eigValS = 11.809968eV
+excitation# = 169      eigValS = 11.814063eV
+excitation# = 170      eigValS = 11.816777eV
+excitation# = 171      eigValS = 11.863194eV
+excitation# = 172      eigValS = 11.896187eV
+excitation# = 173      eigValS = 11.901889eV
+excitation# = 174      eigValS = 11.904142eV
+excitation# = 175      eigValS = 11.905216eV
+excitation# = 176      eigValS = 11.912139eV
+excitation# = 177      eigValS = 11.91334eV
+excitation# = 178      eigValS = 11.917354eV
+excitation# = 179      eigValS = 11.919235eV
+excitation# = 180      eigValS = 12.070543eV
+excitation# = 181      eigValS = 12.073115eV
+excitation# = 182      eigValS = 12.074123eV
+excitation# = 183      eigValS = 12.080983eV
+excitation# = 184      eigValS = 12.087454eV
+excitation# = 185      eigValS = 12.097751eV
+excitation# = 186      eigValS = 12.115153eV
+excitation# = 187      eigValS = 12.142347eV
+excitation# = 188      eigValS = 12.171958eV
+excitation# = 189      eigValS = 12.175783eV
+excitation# = 190      eigValS = 12.190054eV
+excitation# = 191      eigValS = 12.204538eV
+excitation# = 192      eigValS = 12.433648eV
+excitation# = 193      eigValS = 12.470206eV
+excitation# = 194      eigValS = 12.493948eV
+excitation# = 195      eigValS = 12.556246eV
+excitation# = 196      eigValS = 12.60876eV
+excitation# = 197      eigValS = 12.654904eV
+excitation# = 198      eigValS = 13.347042eV
+excitation# = 199      eigValS = 13.367266eV
+excitation# = 200      eigValS = 13.385749eV
+excitation# = 201      eigValS = 13.473825eV
+excitation# = 202      eigValS = 13.506303eV
+excitation# = 203      eigValS = 13.562042eV
+excitation# = 204      eigValS = 13.67011eV
+excitation# = 205      eigValS = 13.678648eV
+excitation# = 206      eigValS = 13.79094eV
+excitation# = 207      eigValS = 13.846626eV
+excitation# = 208      eigValS = 14.015964eV
+excitation# = 209      eigValS = 14.115369eV
+excitation# = 210      eigValS = 14.169667eV
+excitation# = 211      eigValS = 14.17259eV
+excitation# = 212      eigValS = 14.174108eV
+excitation# = 213      eigValS = 14.176976eV
+excitation# = 214      eigValS = 14.190492eV
+excitation# = 215      eigValS = 14.211267eV
+excitation# = 216      eigValS = 14.21253eV
+excitation# = 217      eigValS = 14.221533eV
+excitation# = 218      eigValS = 14.222304eV
+excitation# = 219      eigValS = 14.22755eV
+excitation# = 220      eigValS = 14.229727eV
+excitation# = 221      eigValS = 14.230486eV
+excitation# = 222      eigValS = 14.235466eV
+excitation# = 223      eigValS = 14.24005eV
+excitation# = 224      eigValS = 14.243137eV
+excitation# = 225      eigValS = 14.285665eV
+excitation# = 226      eigValS = 14.309031eV
+excitation# = 227      eigValS = 14.316611eV
+excitation# = 228      eigValS = 14.320839eV
+excitation# = 229      eigValS = 14.337923eV
+excitation# = 230      eigValS = 14.340951eV
+excitation# = 231      eigValS = 14.353629eV
+excitation# = 232      eigValS = 14.358328eV
+excitation# = 233      eigValS = 14.361285eV
+excitation# = 234      eigValS = 14.365415eV
+excitation# = 235      eigValS = 14.371635eV
+excitation# = 236      eigValS = 14.374238eV
+excitation# = 237      eigValS = 14.379149eV
+excitation# = 238      eigValS = 14.379989eV
+excitation# = 239      eigValS = 14.554062eV
+excitation# = 240      eigValS = 14.56534eV
+excitation# = 241      eigValS = 14.571503eV
+excitation# = 242      eigValS = 14.579766eV
+excitation# = 243      eigValS = 14.598183eV
+excitation# = 244      eigValS = 14.620462eV
+excitation# = 245      eigValS = 14.650698eV
+excitation# = 246      eigValS = 14.684637eV
+excitation# = 247      eigValS = 14.690782eV
+excitation# = 248      eigValS = 14.699154eV
+excitation# = 249      eigValS = 14.708023eV
+excitation# = 250      eigValS = 14.725214eV
+excitation# = 251      eigValS = 14.733189eV
+excitation# = 252      eigValS = 14.756716eV
+excitation# = 253      eigValS = 14.768951eV
+excitation# = 254      eigValS = 14.809607eV
+excitation# = 255      eigValS = 14.838142eV
+excitation# = 256      eigValS = 14.869835eV
+excitation# = 257      eigValS = 14.901826eV
+excitation# = 258      eigValS = 14.942133eV
+excitation# = 259      eigValS = 15.004549eV
+excitation# = 260      eigValS = 15.026264eV
+excitation# = 261      eigValS = 15.128556eV
+excitation# = 262      eigValS = 15.163459eV
+excitation# = 263      eigValS = 15.239821eV
+excitation# = 264      eigValS = 15.251014eV
+excitation# = 265      eigValS = 15.316724eV
+excitation# = 266      eigValS = 15.386301eV
+excitation# = 267      eigValS = 15.508918eV
+excitation# = 268      eigValS = 15.531122eV
+excitation# = 269      eigValS = 15.536935eV
+excitation# = 270      eigValS = 15.553358eV
+excitation# = 271      eigValS = 15.567298eV
+excitation# = 272      eigValS = 15.598541eV
+excitation# = 273      eigValS = 15.734237eV
+excitation# = 274      eigValS = 15.840958eV
+excitation# = 275      eigValS = 15.953548eV
+excitation# = 276      eigValS = 16.242092eV
+excitation# = 277      eigValS = 16.25661eV
+excitation# = 278      eigValS = 16.280743eV
+excitation# = 279      eigValS = 16.29325eV
+excitation# = 280      eigValS = 16.306743eV
+excitation# = 281      eigValS = 16.351256eV
+excitation# = 282      eigValS = 16.748311eV
+excitation# = 283      eigValS = 16.752061eV
+excitation# = 284      eigValS = 16.754412eV
+excitation# = 285      eigValS = 17.126803eV
+excitation# = 286      eigValS = 17.163041eV
+excitation# = 287      eigValS = 17.196eV
+excitation# = 288      eigValS = 17.215998eV
+excitation# = 289      eigValS = 17.269463eV
+excitation# = 290      eigValS = 17.290901eV
+excitation# = 291      eigValS = 17.293582eV
+excitation# = 292      eigValS = 17.298024eV
+excitation# = 293      eigValS = 17.299446eV
+excitation# = 294      eigValS = 17.303719eV
+excitation# = 295      eigValS = 17.306286eV
+excitation# = 296      eigValS = 17.311745eV
+excitation# = 297      eigValS = 17.440782eV
+excitation# = 298      eigValS = 19.467833eV
+excitation# = 299      eigValS = 19.483318eV
+excitation# = 300      eigValS = 19.500422eV
+excitation# = 301      eigValS = 19.516015eV
+excitation# = 302      eigValS = 19.529299eV
+excitation# = 303      eigValS = 19.555748eV
+excitation# = 304      eigValS = 19.570978eV
+excitation# = 305      eigValS = 19.607983eV
+excitation# = 306      eigValS = 19.614245eV
+excitation# = 307      eigValS = 19.624168eV
+excitation# = 308      eigValS = 19.626084eV
+excitation# = 309      eigValS = 19.62889eV
+excitation# = 310      eigValS = 19.634193eV
+excitation# = 311      eigValS = 19.640527eV
+excitation# = 312      eigValS = 19.686697eV
+excitation# = 313      eigValS = 19.696928eV
+excitation# = 314      eigValS = 19.700364eV
+excitation# = 315      eigValS = 19.702925eV
+excitation# = 316      eigValS = 19.714662eV
+excitation# = 317      eigValS = 19.71721eV
+excitation# = 318      eigValS = 19.721188eV
+excitation# = 319      eigValS = 19.72422eV
+excitation# = 320      eigValS = 19.72474eV
+excitation# = 321      eigValS = 19.72744eV
+excitation# = 322      eigValS = 19.731458eV
+excitation# = 323      eigValS = 19.733512eV
+excitation# = 324      eigValS = 19.738427eV
+excitation# = 325      eigValS = 19.759319eV
+excitation# = 326      eigValS = 19.770607eV
+excitation# = 327      eigValS = 19.775597eV
+excitation# = 328      eigValS = 19.827764eV
+excitation# = 329      eigValS = 19.83475eV
+excitation# = 330      eigValS = 19.844282eV
+excitation# = 331      eigValS = 19.852374eV
+excitation# = 332      eigValS = 19.871999eV
+excitation# = 333      eigValS = 19.890212eV
+excitation# = 334      eigValS = 19.900265eV
+excitation# = 335      eigValS = 19.906911eV
+excitation# = 336      eigValS = 19.912699eV
+excitation# = 337      eigValS = 19.924481eV
+excitation# = 338      eigValS = 19.939535eV
+excitation# = 339      eigValS = 19.946187eV
+excitation# = 340      eigValS = 20.001249eV
+excitation# = 341      eigValS = 20.058518eV
+excitation# = 342      eigValS = 20.071194eV
+excitation# = 343      eigValS = 20.088037eV
+excitation# = 344      eigValS = 20.140864eV
+excitation# = 345      eigValS = 20.236893eV
+excitation# = 346      eigValS = 20.317635eV
+excitation# = 347      eigValS = 20.350482eV
+excitation# = 348      eigValS = 20.427635eV
+excitation# = 349      eigValS = 20.479416eV
+excitation# = 350      eigValS = 20.500482eV
+excitation# = 351      eigValS = 20.534252eV
+excitation# = 352      eigValS = 20.57389eV
+excitation# = 353      eigValS = 20.588654eV
+excitation# = 354      eigValS = 20.677802eV
+excitation# = 355      eigValS = 20.698551eV
+excitation# = 356      eigValS = 20.774636eV
+excitation# = 357      eigValS = 20.872429eV
+excitation# = 358      eigValS = 20.895755eV
+excitation# = 359      eigValS = 20.941379eV
+excitation# = 360      eigValS = 20.982627eV
+excitation# = 361      eigValS = 20.988032eV
+excitation# = 362      eigValS = 21.039765eV
+excitation# = 363      eigValS = 21.257612eV
+excitation# = 364      eigValS = 21.271528eV
+excitation# = 365      eigValS = 22.060646eV
+excitation# = 366      eigValS = 22.063399eV
+excitation# = 367      eigValS = 24.353465eV
+excitation# = 368      eigValS = 24.361023eV
+excitation# = 369      eigValS = 24.361645eV
+excitation# = 370      eigValS = 24.363033eV
+excitation# = 371      eigValS = 24.365505eV
+excitation# = 372      eigValS = 24.36876eV
+excitation# = 373      eigValS = 24.435956eV
+excitation# = 374      eigValS = 24.559674eV
+excitation# = 375      eigValS = 24.726526eV
+excitation# = 376      eigValS = 24.753735eV
+excitation# = 377      eigValS = 24.759055eV
+excitation# = 378      eigValS = 24.892285eV
+excitation# = 379      eigValS = 24.91654eV
+excitation# = 380      eigValS = 25.1714eV
+excitation# = 381      eigValS = 25.240552eV
+excitation# = 382      eigValS = 25.252268eV
+excitation# = 383      eigValS = 25.525138eV
+Total Time for Khatri-Rao product         = 0.0013408507  [s]
+Total Time for FFT         = 0.020542921  [s]
+Total Time for Gemm      = 0.054390483  [s]
+Total Time for inverse         = 10.126645  [s]
+Total Time for MPI       = 0.0011123121  [s]
+Total Time for Lacpy         = 3.5919715e-05  [s]
+Total Time for Syevd         = 0.046432635  [s]
+
+Total time for BSE                = 12.1542 [s]
